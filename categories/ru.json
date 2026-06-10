@@ -1,0 +1,266 @@
+[
+    {
+        "name": "Важность дуа",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 Подкатегорий"
+    },
+    {
+        "name": "Превосходство дуа",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Время дуа",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Принятие дуа",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Утро и вечер",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 Подкатегории"
+    },
+    {
+        "name": "Сон",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 Подкатегории"
+    },
+    {
+        "name": "Одежда",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Дом",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 Подкатегории"
+    },
+    {
+        "name": "Туалет",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Азан и Икама",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 Подкатегории"
+    },
+    {
+        "name": "Омовение и купание",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 Подкатегории"
+    },
+    {
+        "name": "Мечеть",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 Подкатегорий"
+    },
+    {
+        "name": "Намаз",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 Подкатегорий"
+    },
+    {
+        "name": "Витр и другое",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 Подкатегорий"
+    },
+    {
+        "name": "Могила / Похороны",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 Подкатегорий"
+    },
+    {
+        "name": "Пост",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Путешествие",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Хадж и Умра",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Жертвоприношение",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Защита от зла",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 Подкатегорий"
+    },
+    {
+        "name": "Прощение",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 Подкатегории"
+    },
+    {
+        "name": "Брак",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 Подкатегории"
+    },
+    {
+        "name": "Семья",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Долг",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Тревога",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Опасность",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 Подкатегории"
+    },
+    {
+        "name": "Осуждение/Похвала",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 Подкатегории"
+    },
+    {
+        "name": "Этикет",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 Подкатегорий"
+    },
+    {
+        "name": "Встреча",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Еда",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 Подкатегорий"
+    },
+    {
+        "name": "Животные",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Дождь/Природа",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Болезнь",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 Подкатегории"
+    },
+    {
+        "name": "Джинны/Болезни",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 Подкатегории"
+    },
+    {
+        "name": "Коранические дуа",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 Подкатегории"
+    },
+    {
+        "name": "Величайшее имя Аллаха",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Дуа Пророка",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Дуа из хадисов",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Дуа сахаба",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Маснун дуа",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Другие дуа",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Что говорить и когда",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "Ид",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 Подкатегория"
+    },
+    {
+        "name": "40 дуа Раббана",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 Подкатегория"
+    }
+]

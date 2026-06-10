@@ -1,0 +1,1829 @@
+[
+    {
+        "id": 1,
+        "title": "Sulane sõltub oma Issandast",
+        "category": "duas-importance",
+        "dua-ids": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Kõige olulisem asi, mida Allahilt paluda",
+        "category": "duas-importance",
+        "dua-ids": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Palve Paradiisi ja kaitse eest tule eest",
+        "category": "duas-importance",
+        "dua-ids": [
+            13,
+            14
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Dua usus kindlaks jäämiseks",
+        "category": "duas-importance",
+        "dua-ids": [
+            15,
+            16,
+            922
+        ]
+    },
+    {
+        "id": 5,
+        "title": "Dua hea tulemuse saamiseks kõigis tegudes",
+        "category": "duas-importance",
+        "dua-ids": [
+            17
+        ]
+    },
+    {
+        "id": 6,
+        "title": "Iga hea asja otsimine, mida Allah võib anda",
+        "category": "duas-importance",
+        "dua-ids": [
+            18,
+            19
+        ]
+    },
+    {
+        "id": 7,
+        "title": "Kaitse õuduse, viletsuse, halbade tagajärgede ja vaenlase rõõmu eest",
+        "category": "duas-importance",
+        "dua-ids": [
+            20
+        ]
+    },
+    {
+        "id": 8,
+        "title": "Tasbeeh, Tahmid, Tahlil, Takbeer suurepärasus",
+        "category": "duas-excellence",
+        "dua-ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+        ]
+    },
+    {
+        "id": 9,
+        "title": "Ajad ja kohad, kus dua vastu võetakse",
+        "category": "time-of-dua",
+        "dua-ids": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+        ]
+    },
+    {
+        "id": 10,
+        "title": "Need, kelle duad vastu võetakse",
+        "category": "dua-acceptance",
+        "dua-ids": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
+        ]
+    },
+    {
+        "id": 11,
+        "title": "Dua suurepärasus hommikul ja õhtul",
+        "category": "morning-and-evening",
+        "dua-ids": [
+            77
+        ]
+    },
+    {
+        "id": 12,
+        "title": "Hommikune ja Õhtune Adhkar",
+        "category": "morning-and-evening",
+        "dua-ids": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            862,
+            864,
+            866,
+            1001
+        ]
+    },
+    {
+        "id": 13,
+        "title": "Dhikr kiires olukorras",
+        "category": "morning-and-evening",
+        "dua-ids": [
+            111,
+            112,
+            113,
+            114,
+            863,
+            865,
+            867
+        ]
+    },
+    {
+        "id": 14,
+        "title": "Enne magamajäämist",
+        "category": "sleep",
+        "dua-ids": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137
+        ]
+    },
+    {
+        "id": 15,
+        "title": "Pärast ärkamist",
+        "category": "sleep",
+        "dua-ids": [
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145
+        ]
+    },
+    {
+        "id": 16,
+        "title": "Riietumisega seotud duad",
+        "category": "cloths",
+        "dua-ids": [
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153
+        ]
+    },
+    {
+        "id": 17,
+        "title": "Kodust lahkudes",
+        "category": "home",
+        "dua-ids": [
+            154,
+            155,
+            156
+        ]
+    },
+    {
+        "id": 18,
+        "title": "Koju sisenedes",
+        "category": "home",
+        "dua-ids": [
+            157,
+            158,
+            159
+        ]
+    },
+    {
+        "id": 19,
+        "title": "Tualetiga seotud duad",
+        "category": "toilet",
+        "dua-ids": [
+            160,
+            161
+        ]
+    },
+    {
+        "id": 20,
+        "title": "Dua adhaani kuulamise ajal",
+        "category": "adhaan-and-iqamah",
+        "dua-ids": [
+            162,
+            163
+        ]
+    },
+    {
+        "id": 21,
+        "title": "Dua pärast adhaani",
+        "category": "adhaan-and-iqamah",
+        "dua-ids": [
+            164,
+            165
+        ]
+    },
+    {
+        "id": 22,
+        "title": "Dua Adhaani ja Iqamahi vahel",
+        "category": "adhaan-and-iqamah",
+        "dua-ids": [
+            166,
+            167
+        ]
+    },
+    {
+        "id": 23,
+        "title": "Dua Imaamile ja Mu'adhdhinile",
+        "category": "adhaan-and-iqamah",
+        "dua-ids": [
+            168
+        ]
+    },
+    {
+        "id": 24,
+        "title": "Pesemise (wudu) alustamisel",
+        "category": "ablution-and-bath",
+        "dua-ids": [
+            169
+        ]
+    },
+    {
+        "id": 25,
+        "title": "Pärast pesemise lõpetamist",
+        "category": "ablution-and-bath",
+        "dua-ids": [
+            170,
+            171,
+            172
+        ]
+    },
+    {
+        "id": 26,
+        "title": "Mošeesse minnes",
+        "category": "mosque",
+        "dua-ids": [
+            173,
+            174
+        ]
+    },
+    {
+        "id": 27,
+        "title": "Mošeesse sisenedes",
+        "category": "mosque",
+        "dua-ids": [
+            175,
+            176,
+            177,
+            178
+        ]
+    },
+    {
+        "id": 28,
+        "title": "Mošeest lahkudes",
+        "category": "mosque",
+        "dua-ids": [
+            179,
+            180,
+            181,
+            182,
+            183
+        ]
+    },
+    {
+        "id": 29,
+        "title": "Kadunud asjadest teatamine mošees",
+        "category": "mosque",
+        "dua-ids": [
+            184
+        ]
+    },
+    {
+        "id": 30,
+        "title": "Kauplemine mošees",
+        "category": "mosque",
+        "dua-ids": [
+            185
+        ]
+    },
+    {
+        "id": 31,
+        "title": "Duad pärast Takbeeri (palve algus)",
+        "category": "salah",
+        "dua-ids": [
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            872
+        ]
+    },
+    {
+        "id": 32,
+        "title": "Kui sind vaevavad sosinad palves või ettelugemises",
+        "category": "salah",
+        "dua-ids": [
+            193
+        ]
+    },
+    {
+        "id": 33,
+        "title": "Duad rukoos",
+        "category": "salah",
+        "dua-ids": [
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            871,
+            873
+        ]
+    },
+    {
+        "id": 34,
+        "title": "Rukoost tõustes",
+        "category": "salah",
+        "dua-ids": [
+            202,
+            203
+        ]
+    },
+    {
+        "id": 35,
+        "title": "Duad rukoo seisundis",
+        "category": "salah",
+        "dua-ids": [
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            874,
+            876
+        ]
+    },
+    {
+        "id": 36,
+        "title": "Duad kummarduses [sujood]",
+        "category": "salah",
+        "dua-ids": [
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221
+        ]
+    },
+    {
+        "id": 37,
+        "title": "Duad kahe kummarduse vahel",
+        "category": "salah",
+        "dua-ids": [
+            222,
+            223
+        ]
+    },
+    {
+        "id": 38,
+        "title": "Kummardus Koraani ettelugemise tõttu",
+        "category": "salah",
+        "dua-ids": [
+            224,
+            225,
+            226,
+            227
+        ]
+    },
+    {
+        "id": 39,
+        "title": "Tashahhud",
+        "category": "salah",
+        "dua-ids": [
+            228,
+            868,
+            869
+        ]
+    },
+    {
+        "id": 40,
+        "title": "Palved Prohvetile (ﷺ) pärast tashahhudi",
+        "category": "salah",
+        "dua-ids": [
+            229,
+            230
+        ]
+    },
+    {
+        "id": 41,
+        "title": "Duad pärast viimast tashahhudi ja enne salami",
+        "category": "salah",
+        "dua-ids": [
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            875
+        ]
+    },
+    {
+        "id": 42,
+        "title": "Duad palves",
+        "category": "salah",
+        "dua-ids": [
+            246,
+            870
+        ]
+    },
+    {
+        "id": 43,
+        "title": "Duad pärast Fajri ja Maghribit",
+        "category": "salah",
+        "dua-ids": [
+            247,
+            248,
+            249
+        ]
+    },
+    {
+        "id": 44,
+        "title": "Masnun Dhikr pärast kohustuslikke palveid",
+        "category": "salah",
+        "dua-ids": [
+            250,
+            251,
+            252,
+            253,
+            254,
+            255
+        ]
+    },
+    {
+        "id": 45,
+        "title": "Duad pärast salami",
+        "category": "salah",
+        "dua-ids": [
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268
+        ]
+    },
+    {
+        "id": 46,
+        "title": "Dua pärast Fajri palvet",
+        "category": "salah",
+        "dua-ids": [
+            269,
+            270
+        ]
+    },
+    {
+        "id": 47,
+        "title": "Muud palvega seotud duad",
+        "category": "salah",
+        "dua-ids": [
+            271,
+            272
+        ]
+    },
+    {
+        "id": 48,
+        "title": "Dua Tahajjudi palve alustamiseks",
+        "category": "witr-and-other",
+        "dua-ids": [
+            273,
+            877,
+            878
+        ]
+    },
+    {
+        "id": 49,
+        "title": "Witri palve dua",
+        "category": "witr-and-other",
+        "dua-ids": [
+            274,
+            275,
+            276
+        ]
+    },
+    {
+        "id": 50,
+        "title": "Suurad, mida Prohvet (ﷺ) luges Witris",
+        "category": "witr-and-other",
+        "dua-ids": [
+            277
+        ]
+    },
+    {
+        "id": 51,
+        "title": "Dua Qunut",
+        "category": "witr-and-other",
+        "dua-ids": [
+            278,
+            279,
+            280
+        ]
+    },
+    {
+        "id": 52,
+        "title": "Tahajjudi palve (Qiyam Al Layl)",
+        "category": "witr-and-other",
+        "dua-ids": [
+            281,
+            282
+        ]
+    },
+    {
+        "id": 53,
+        "title": "Mõned erilised palved",
+        "category": "witr-and-other",
+        "dua-ids": [
+            283,
+            284
+        ]
+    },
+    {
+        "id": 54,
+        "title": "Asjad, mida teha surnute heaks",
+        "category": "grave-funeral",
+        "dua-ids": [
+            285
+        ]
+    },
+    {
+        "id": 55,
+        "title": "Surnute matmine",
+        "category": "grave-funeral",
+        "dua-ids": [
+            286,
+            287,
+            288,
+            289
+        ]
+    },
+    {
+        "id": 56,
+        "title": "Duad haudade külastamiseks",
+        "category": "grave-funeral",
+        "dua-ids": [
+            290,
+            291,
+            292,
+            293
+        ]
+    },
+    {
+        "id": 57,
+        "title": "Matusetoimingud",
+        "category": "grave-funeral",
+        "dua-ids": [
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303
+        ]
+    },
+    {
+        "id": 58,
+        "title": "Duad lapse matustel",
+        "category": "grave-funeral",
+        "dua-ids": [
+            304,
+            305,
+            306,
+            307,
+            308,
+            309
+        ]
+    },
+    {
+        "id": 59,
+        "title": "Duad, mida lugeda ramadaani ajal",
+        "category": "fasting",
+        "dua-ids": [
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317
+        ]
+    },
+    {
+        "id": 60,
+        "title": "Duad reisijale (Musafir)",
+        "category": "travel",
+        "dua-ids": [
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            879
+        ]
+    },
+    {
+        "id": 61,
+        "title": "Duad palveränduritele (Hajji)",
+        "category": "hajj-and-umrah",
+        "dua-ids": [
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            880,
+            881,
+            882,
+            883,
+            884,
+            885,
+            886,
+            887,
+            888,
+            889,
+            890,
+            891
+        ]
+    },
+    {
+        "id": 62,
+        "title": "Duad ohverdajale",
+        "category": "sacrifice",
+        "dua-ids": [
+            346,
+            347,
+            348,
+            349,
+            350
+        ]
+    },
+    {
+        "id": 63,
+        "title": "Duad kuradi ja tema sosinate väljatõrjumiseks",
+        "category": "evil-protection",
+        "dua-ids": [
+            351,
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359
+        ]
+    },
+    {
+        "id": 64,
+        "title": "Palved lapse ohutuse tagamiseks",
+        "category": "evil-protection",
+        "dua-ids": [
+            360,
+            361,
+            362,
+            363
+        ]
+    },
+    {
+        "id": 65,
+        "title": "Teised kurjusega seotud palved",
+        "category": "evil-protection",
+        "dua-ids": [
+            364,
+            365,
+            366,
+            367,
+            368
+        ]
+    },
+    {
+        "id": 66,
+        "title": "Kui tunnete oma südames waswasat (kurje sosinaid)",
+        "category": "evil-protection",
+        "dua-ids": [
+            369,
+            370,
+            371,
+            372
+        ]
+    },
+    {
+        "id": 67,
+        "title": "Otsi varjupaika Dajjali kurjuse eest",
+        "category": "evil-protection",
+        "dua-ids": [
+            373
+        ]
+    },
+    {
+        "id": 68,
+        "title": "Vihasena",
+        "category": "evil-protection",
+        "dua-ids": [
+            374,
+            375,
+            376
+        ]
+    },
+    {
+        "id": 69,
+        "title": "Parim andestuspalve - Sayyidul Istigfar",
+        "category": "forgiveness",
+        "dua-ids": [
+            382
+        ]
+    },
+    {
+        "id": 70,
+        "title": "Hadithis mainitud Istigfaar",
+        "category": "forgiveness",
+        "dua-ids": [
+            377,
+            378,
+            379,
+            380,
+            381,
+            920,
+            921,
+            932,
+            935,
+            936,
+            937,
+            938,
+            940,
+            957,
+            958,
+            959,
+            960,
+            961,
+            962,
+            963,
+            964
+        ]
+    },
+    {
+        "id": 71,
+        "title": "Koraanis mainitud Istigfaar",
+        "category": "forgiveness",
+        "dua-ids": [
+            939,
+            942,
+            943,
+            944,
+            945,
+            946,
+            947,
+            948,
+            949,
+            950,
+            951,
+            952,
+            953,
+            954,
+            955,
+            956
+        ]
+    },
+    {
+        "id": 72,
+        "title": "Koraani ja hadithi sõnad meeleparandusest",
+        "category": "forgiveness",
+        "dua-ids": [
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389
+        ]
+    },
+    {
+        "id": 73,
+        "title": "Abielujutlus",
+        "category": "marriage",
+        "dua-ids": [
+            390
+        ]
+    },
+    {
+        "id": 74,
+        "title": "Õnnistused pärast abiellumist",
+        "category": "marriage",
+        "dua-ids": [
+            391,
+            392,
+            393,
+            394,
+            395
+        ]
+    },
+    {
+        "id": 75,
+        "title": "Vastsündinuga seotud duad",
+        "category": "marriage",
+        "dua-ids": [
+            396,
+            397
+        ]
+    },
+    {
+        "id": 76,
+        "title": "Perekonnaga seotud duad",
+        "category": "family",
+        "dua-ids": [
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            892
+        ]
+    },
+    {
+        "id": 77,
+        "title": "Duad võla tasumiseks",
+        "category": "debt",
+        "dua-ids": [
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            458,
+            459,
+            899
+        ]
+    },
+    {
+        "id": 78,
+        "title": "Duad hädasolijatele",
+        "category": "anxiety",
+        "dua-ids": [
+            420,
+            421,
+            422,
+            423,
+            424,
+            425,
+            426,
+            427,
+            893,
+            894,
+            895
+        ]
+    },
+    {
+        "id": 79,
+        "title": "Duad lootusetuse ajal",
+        "category": "danger",
+        "dua-ids": [
+            428,
+            429
+        ]
+    },
+    {
+        "id": 80,
+        "title": "Duad kahju kartuse ajal",
+        "category": "danger",
+        "dua-ids": [
+            430,
+            431,
+            432
+        ]
+    },
+    {
+        "id": 81,
+        "title": "Duad, mida lugeda ohus olles",
+        "category": "danger",
+        "dua-ids": [
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447,
+            448,
+            449
+        ]
+    },
+    {
+        "id": 82,
+        "title": "Sõjaga seotud duad",
+        "category": "danger",
+        "dua-ids": [
+            896,
+            897,
+            900,
+            901,
+            902
+        ]
+    },
+    {
+        "id": 83,
+        "title": "Palved hukkamõistmisel ja kiitmisel",
+        "category": "condemnationpraise",
+        "dua-ids": [
+            450,
+            451,
+            452
+        ]
+    },
+    {
+        "id": 84,
+        "title": "Duad teiste heaolu nimel",
+        "category": "condemnationpraise",
+        "dua-ids": [
+            453,
+            454,
+            455,
+            456,
+            457,
+            460,
+            461,
+            898
+        ]
+    },
+    {
+        "id": 85,
+        "title": "Aevastamise ja haigutamise etikett",
+        "category": "manners",
+        "dua-ids": [
+            462,
+            463,
+            464,
+            465,
+            466,
+            467
+        ]
+    },
+    {
+        "id": 86,
+        "title": "Aevastamise duad",
+        "category": "manners",
+        "dua-ids": [
+            468,
+            469,
+            470,
+            471,
+            472,
+            473
+        ]
+    },
+    {
+        "id": 87,
+        "title": "Duad koosoleku lõpus",
+        "category": "manners",
+        "dua-ids": [
+            474,
+            475
+        ]
+    },
+    {
+        "id": 88,
+        "title": "Duad lugemisel, kui midagi meeldivat/kahjulikku nähakse",
+        "category": "manners",
+        "dua-ids": [
+            476,
+            477
+        ]
+    },
+    {
+        "id": 89,
+        "title": "Kiitmise duad",
+        "category": "manners",
+        "dua-ids": [
+            478,
+            479
+        ]
+    },
+    {
+        "id": 90,
+        "title": "Tervitamise (Salam) etikett",
+        "category": "manners",
+        "dua-ids": [
+            480,
+            481,
+            904
+        ]
+    },
+    {
+        "id": 91,
+        "title": "Duad erinevate kommete kohta",
+        "category": "manners",
+        "dua-ids": [
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            903
+        ]
+    },
+    {
+        "id": 92,
+        "title": "Dua koosolekul viibivale isikule",
+        "category": "gathering",
+        "dua-ids": [
+            492,
+            493,
+            494,
+            495,
+            496
+        ]
+    },
+    {
+        "id": 93,
+        "title": "Söömise ja joomise etikett",
+        "category": "food",
+        "dua-ids": [
+            497
+        ]
+    },
+    {
+        "id": 94,
+        "title": "Palved söögi alguses",
+        "category": "food",
+        "dua-ids": [
+            498,
+            499
+        ]
+    },
+    {
+        "id": 95,
+        "title": "Kui unustate alguses Allahi nime mainida",
+        "category": "food",
+        "dua-ids": [
+            500
+        ]
+    },
+    {
+        "id": 96,
+        "title": "Dua söömise ja joomise vahel",
+        "category": "food",
+        "dua-ids": [
+            501
+        ]
+    },
+    {
+        "id": 97,
+        "title": "Duad söögi lõpus",
+        "category": "food",
+        "dua-ids": [
+            502,
+            503,
+            504,
+            505,
+            506,
+            905,
+            906
+        ]
+    },
+    {
+        "id": 98,
+        "title": "Dua külaliselt võõrustajale",
+        "category": "food",
+        "dua-ids": [
+            507,
+            508,
+            509
+        ]
+    },
+    {
+        "id": 99,
+        "title": "Loomadega seotud duad",
+        "category": "animals",
+        "dua-ids": [
+            510,
+            511,
+            512,
+            513,
+            514,
+            515
+        ]
+    },
+    {
+        "id": 100,
+        "title": "Loodusega seotud duad",
+        "category": "rainnature",
+        "dua-ids": [
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523,
+            524,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            907,
+            908,
+            909,
+            910,
+            911,
+            912
+        ]
+    },
+    {
+        "id": 101,
+        "title": "Duad haigele",
+        "category": "sickness",
+        "dua-ids": [
+            531,
+            532,
+            533,
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544,
+            545,
+            546,
+            547,
+            548,
+            549,
+            550,
+            913,
+            914,
+            915,
+            916,
+            917,
+            918
+        ]
+    },
+    {
+        "id": 102,
+        "title": "Duad surnule",
+        "category": "sickness",
+        "dua-ids": [
+            551,
+            552
+        ]
+    },
+    {
+        "id": 103,
+        "title": "Kurja silmaga seotud duad",
+        "category": "sickness",
+        "dua-ids": [
+            553,
+            554,
+            555,
+            556,
+            557,
+            558,
+            919
+        ]
+    },
+    {
+        "id": 104,
+        "title": "Mida teha jinni, musta maagia ja haiguste ravis",
+        "category": "jinndiseases",
+        "dua-ids": [
+            559,
+            560,
+            561,
+            562,
+            563,
+            564,
+            565,
+            566,
+            567,
+            568,
+            569,
+            570,
+            571,
+            572,
+            573,
+            574,
+            575,
+            576,
+            577,
+            578
+        ]
+    },
+    {
+        "id": 105,
+        "title": "Mida teha pärast valdamise kinnitamist",
+        "category": "jinndiseases",
+        "dua-ids": [
+            579,
+            580,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593
+        ]
+    },
+    {
+        "id": 106,
+        "title": "Rõhututega seotud duad",
+        "category": "quranic-dua",
+        "dua-ids": [
+            594,
+            595,
+            596,
+            597,
+            598,
+            599,
+            600,
+            601,
+            602,
+            603,
+            1000
+        ]
+    },
+    {
+        "id": 107,
+        "title": "Duad andestuse otsimiseks",
+        "category": "quranic-dua",
+        "dua-ids": [
+            604,
+            605,
+            606,
+            607,
+            608,
+            609,
+            610,
+            611,
+            612,
+            613,
+            614,
+            615,
+            616,
+            617,
+            924
+        ]
+    },
+    {
+        "id": 108,
+        "title": "Üldised palved",
+        "category": "quranic-dua",
+        "dua-ids": [
+            618,
+            619,
+            620,
+            621,
+            622,
+            623,
+            624,
+            625,
+            626,
+            627,
+            628,
+            629,
+            630,
+            631,
+            632,
+            633,
+            634
+        ]
+    },
+    {
+        "id": 109,
+        "title": "Muud duad",
+        "category": "quranic-dua",
+        "dua-ids": [
+            635,
+            636,
+            637,
+            638,
+            639,
+            640,
+            641,
+            642,
+            643,
+            644,
+            645,
+            646,
+            647,
+            648,
+            649,
+            650,
+            651,
+            652,
+            653,
+            654,
+            655,
+            656,
+            657,
+            658,
+            659,
+            660,
+            661,
+            662,
+            663,
+            664,
+            665,
+            666,
+            667,
+            668,
+            669,
+            670,
+            671,
+            672,
+            673,
+            674,
+            675,
+            676
+        ]
+    },
+    {
+        "id": 110,
+        "title": "Palved Allahi nimel",
+        "category": "greatest-name-of-allah",
+        "dua-ids": [
+            677,
+            678,
+            679,
+            680,
+            681,
+            682,
+            683
+        ]
+    },
+    {
+        "id": 111,
+        "title": "Viis, kuidas Prohvetid ja Sõnumitoojad palvetasid",
+        "category": "prophets-dua",
+        "dua-ids": [
+            684,
+            685,
+            686,
+            687,
+            688,
+            689,
+            690,
+            691,
+            692,
+            693,
+            694
+        ]
+    },
+    {
+        "id": 112,
+        "title": "Kuidas Prohvet (ﷺ) ja tema kaaslased duasid tegid",
+        "category": "duas-of-hadith",
+        "dua-ids": [
+            695,
+            696,
+            697,
+            698,
+            699,
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717,
+            718,
+            719,
+            720,
+            721,
+            722,
+            723,
+            724,
+            725,
+            726,
+            727,
+            728,
+            729,
+            730,
+            731,
+            732,
+            733,
+            734,
+            735,
+            736,
+            737,
+            738,
+            739,
+            740,
+            741,
+            742,
+            743,
+            744,
+            745,
+            746,
+            747,
+            748,
+            749,
+            750,
+            751,
+            752,
+            753,
+            754,
+            755,
+            756,
+            757,
+            758,
+            759,
+            760,
+            761,
+            762,
+            763,
+            764,
+            765,
+            766,
+            767,
+            768,
+            769,
+            770,
+            771,
+            772,
+            773,
+            774,
+            775,
+            776,
+            777,
+            778,
+            779,
+            780,
+            781,
+            782,
+            783,
+            923
+        ]
+    },
+    {
+        "id": 113,
+        "title": "Muhammadist (ﷺ) ja tema kaaslastest",
+        "category": "duas-of-sahaba",
+        "dua-ids": [
+            784,
+            785,
+            786,
+            787,
+            788,
+            789,
+            790,
+            791,
+            792,
+            793,
+            794,
+            795,
+            796,
+            797,
+            798,
+            799,
+            800,
+            801
+        ]
+    },
+    {
+        "id": 114,
+        "title": "Mõned hadithis mainitud palved",
+        "category": "masnun-duas",
+        "dua-ids": [
+            802,
+            803,
+            804,
+            805,
+            806,
+            807,
+            808,
+            809,
+            810,
+            811,
+            812,
+            813,
+            814,
+            815,
+            816
+        ]
+    },
+    {
+        "id": 115,
+        "title": "Palved erinevatel teemadel",
+        "category": "other-duas",
+        "dua-ids": [
+            817,
+            818,
+            819,
+            820,
+            821,
+            822,
+            823,
+            824,
+            825,
+            826,
+            827,
+            828,
+            829,
+            830,
+            831,
+            832,
+            833,
+            834,
+            835,
+            836,
+            837,
+            838,
+            839,
+            925
+        ]
+    },
+    {
+        "id": 116,
+        "title": "Igapäevased sunnah laused",
+        "category": "when-to-say-what",
+        "dua-ids": [
+            840,
+            841,
+            842,
+            843,
+            844,
+            845,
+            846,
+            847,
+            848,
+            849,
+            850,
+            851,
+            852,
+            853,
+            854,
+            855,
+            856,
+            857,
+            858,
+            859,
+            860,
+            861
+        ]
+    },
+    {
+        "id": 117,
+        "title": "Eidi päeval loetavad duad",
+        "category": "eid",
+        "dua-ids": [
+            926,
+            927,
+            928,
+            929
+        ]
+    },
+    {
+        "id": 118,
+        "title": "Rabbana Duad",
+        "category": "40-rabbana-duas",
+        "dua-ids": [
+            930,
+            931,
+            933,
+            934,
+            941,
+            965,
+            966,
+            967,
+            968,
+            969,
+            970,
+            971,
+            972,
+            973,
+            974,
+            975,
+            976,
+            977,
+            978,
+            979,
+            980,
+            981,
+            982,
+            983,
+            984,
+            985,
+            986,
+            987,
+            988,
+            989,
+            990,
+            991,
+            992,
+            993,
+            994,
+            995,
+            996,
+            997,
+            998,
+            999
+        ]
+    }
+]

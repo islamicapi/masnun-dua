@@ -1,0 +1,266 @@
+[
+    {
+        "name": "Mahimmancin addu'a",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 Rukunoni"
+    },
+    {
+        "name": "Falalar addu'a",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Lokacin addu'a",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Karɓar addu'a",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Safe da maraice",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 Rukunoni"
+    },
+    {
+        "name": "Barci",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 Rukunoni"
+    },
+    {
+        "name": "Tufafi",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Gida",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 Rukunoni"
+    },
+    {
+        "name": "Bandaki",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Kiran salla da ikama",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 Rukunoni"
+    },
+    {
+        "name": "Alwala da wanka",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 Rukunoni"
+    },
+    {
+        "name": "Masallaci",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 Rukunoni"
+    },
+    {
+        "name": "Sallah",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 Rukunoni"
+    },
+    {
+        "name": "Witri da sauransu",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 Rukunoni"
+    },
+    {
+        "name": "Kabari / Jana'iza",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 Rukunoni"
+    },
+    {
+        "name": "Azumi",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Tafiya",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Hajji da Umra",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Yanka",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Kariya daga sharri",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 Rukunoni"
+    },
+    {
+        "name": "Gafara",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 Rukunoni"
+    },
+    {
+        "name": "Aure",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 Rukunoni"
+    },
+    {
+        "name": "Iyali",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Bashi",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Damuwa",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Hatsari",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 Rukunoni"
+    },
+    {
+        "name": "Zargi/Yabo",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 Rukunoni"
+    },
+    {
+        "name": "Ladabi",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 Rukunoni"
+    },
+    {
+        "name": "Taro",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Abinci da abin sha",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 Rukunoni"
+    },
+    {
+        "name": "Dabbobi",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Ruwa/Hali",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Rashin lafiya",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 Rukunoni"
+    },
+    {
+        "name": "Aljani/Cututtuka",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 Rukunoni"
+    },
+    {
+        "name": "Addu'ar kur'ani",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 Rukunoni"
+    },
+    {
+        "name": "Sunan Allah mafi girma",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Addu'ar Annabi",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Addu'ar hadisi",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Addu'ar sahaba",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Addu'ar masnun",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Sauran addu'o'i",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Yaushe za a ce me",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "Sallah",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 Rukuni"
+    },
+    {
+        "name": "40 Rabbana",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 Rukuni"
+    }
+]

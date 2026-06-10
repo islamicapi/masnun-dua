@@ -1,0 +1,266 @@
+[
+    {
+        "name": "दुआको महत्त्व",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 उपश्रेणीहरू"
+    },
+    {
+        "name": "दुआको उत्कृष्टता",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "दुआको समय",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "दुआ स्वीकृति",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "बिहान र साँझ",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 उपश्रेणीहरू"
+    },
+    {
+        "name": "निद्रा",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 उपश्रेणीहरू"
+    },
+    {
+        "name": "कपडा",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "घर",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 उपश्रेणीहरू"
+    },
+    {
+        "name": "शौचालय",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "अजान र इकामत",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 उपश्रेणीहरू"
+    },
+    {
+        "name": "वुजु र स्नान",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 उपश्रेणीहरू"
+    },
+    {
+        "name": "मस्जिद",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 उपश्रेणीहरू"
+    },
+    {
+        "name": "नमाज",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 उपश्रेणीहरू"
+    },
+    {
+        "name": "विर र अन्य",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 उपश्रेणीहरू"
+    },
+    {
+        "name": "कब्र / अन्त्येष्टि",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 उपश्रेणीहरू"
+    },
+    {
+        "name": "रोजा",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "यात्रा",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "हज र उमरा",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "कुर्बानी",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "दुष्टताबाट सुरक्षा",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 उपश्रेणीहरू"
+    },
+    {
+        "name": "क्षमा",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 उपश्रेणीहरू"
+    },
+    {
+        "name": "विवाह",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 उपश्रेणीहरू"
+    },
+    {
+        "name": "परिवार",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "ऋण",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "चिन्ता",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "खतरा",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 उपश्रेणीहरू"
+    },
+    {
+        "name": "निन्दा/प्रशंसा",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 उपश्रेणीहरू"
+    },
+    {
+        "name": "शिष्टाचार",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 उपश्रेणीहरू"
+    },
+    {
+        "name": "सभा",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "खाना",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 उपश्रेणीहरू"
+    },
+    {
+        "name": "जनावर",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "वर्षा/प्रकृति",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "बिरामी",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 उपश्रेणीहरू"
+    },
+    {
+        "name": "जिन्न/रोगहरू",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 उपश्रेणीहरू"
+    },
+    {
+        "name": "कुरानी दुआ",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 उपश्रेणीहरू"
+    },
+    {
+        "name": "अल्लाहको महानतम नाम",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "नबीको दुआ",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "हदिसका दुआहरू",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "साहाबाका दुआहरू",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "मस्नून दुआहरू",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "अन्य दुआहरू",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "के भन्ने कहिले",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "ईद",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 उपश्रेणी"
+    },
+    {
+        "name": "४० रब्बाना दुआहरू",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 उपश्रेणी"
+    }
+]

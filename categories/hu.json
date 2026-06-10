@@ -1,0 +1,266 @@
+[
+    {
+        "name": "A fohász fontossága",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 Alkategóriák"
+    },
+    {
+        "name": "A fohász kiválósága",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "A fohász ideje",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "A fohász elfogadása",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Reggel és este",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 Alkategóriák"
+    },
+    {
+        "name": "Alvás",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 Alkategóriák"
+    },
+    {
+        "name": "Ruhák",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Otthon",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 Alkategóriák"
+    },
+    {
+        "name": "Toalett",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Adhán és Iqamah",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 Alkategóriák"
+    },
+    {
+        "name": "Mosdás és fürdés",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 Alkategóriák"
+    },
+    {
+        "name": "Mecset",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 Alkategóriák"
+    },
+    {
+        "name": "Salah",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 Alkategóriák"
+    },
+    {
+        "name": "Witr és egyéb",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 Alkategóriák"
+    },
+    {
+        "name": "Sír / Temetés",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 Alkategóriák"
+    },
+    {
+        "name": "Böjt",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Utazás",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Hajj és Umrah",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Áldozat",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Védelem a gonosztól",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 Alkategóriák"
+    },
+    {
+        "name": "Bocsánat",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 Alkategóriák"
+    },
+    {
+        "name": "Házasság",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 Alkategóriák"
+    },
+    {
+        "name": "Család",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Adósság",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Szorongás",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Veszély",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 Alkategóriák"
+    },
+    {
+        "name": "Elítélés/Dicséret",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 Alkategóriák"
+    },
+    {
+        "name": "Modor",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 Alkategóriák"
+    },
+    {
+        "name": "Gyülekezet",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Étel és ital",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 Alkategóriák"
+    },
+    {
+        "name": "Állatok",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Eső/Természet",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Betegség",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 Alkategóriák"
+    },
+    {
+        "name": "Dzsinn/Betegségek",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 Alkategóriák"
+    },
+    {
+        "name": "Koráni fohász",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 Alkategóriák"
+    },
+    {
+        "name": "Allah legnagyobb neve",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "A Próféta fohásza",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Fohász a hadíszból",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "A Szahabák fohásza",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Masnun fohász",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Egyéb fohászok",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Mikor mit mondjunk",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "Eid",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 Alkategória"
+    },
+    {
+        "name": "40 Rabbana fohász",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 Alkategória"
+    }
+]

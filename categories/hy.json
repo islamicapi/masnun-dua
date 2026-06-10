@@ -1,0 +1,266 @@
+[
+    {
+        "name": "Դուայի կարևորությունը",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Դուայի գերազանցությունը",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Դուայի ժամանակը",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Դուայի ընդունումը",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Առավոտ և երեկո",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Քուն",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Հագուստ",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Տուն",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Զուգարան",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Ազան և Իկամա",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Լվացում և լոգանք",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Մզկիթ",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Սալահ",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Վիտր և այլն",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Գերեզման / Հուղարկավորություն",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Պահք",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Ճանապարհորդություն",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Հաջ և Ումրա",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Զոհաբերություն",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Պաշտպանություն չարից",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Ներում",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Ամուսնություն",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Ընտանիք",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Պարտք",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Տագնապ",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Վտանգ",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Դատապարտում/Գովասանք",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Վարվելակերպ",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Հավաքույթ",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Սնունդ և ըմպելիք",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Կենդանիներ",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Անձրև/Բնություն",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Հիվանդություն",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Ջին/Հիվանդություններ",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Ղուրանական դուա",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 Ենթակատեգորիաներ"
+    },
+    {
+        "name": "Ալլահի մեծագույն անունը",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Մարգարեի դուան",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Դուա հադիսից",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Սահաբաների դուան",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Մասնուն դուա",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Այլ դուաներ",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Երբ ինչ ասել",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "Էյդ",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 Ենթակատեգորիա"
+    },
+    {
+        "name": "40 Ռաբբանա դուա",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 Ենթակատեգորիա"
+    }
+]

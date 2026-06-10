@@ -1,0 +1,43 @@
+{
+  "dua_id": 2,
+  "title": "Namazdan sonra ruzi və kömək duası",
+  "category_tags": [],
+  "introduction": "Peyğəmbər (s.a.s) hər fərz namazından sonra bu duanı oxuyardı, çünki bütün xəzinələrin açarı Allahın əlindədir.",
+  "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيْكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، اَللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ وَلَا مُعْطِيَ لِمَا مَنَعْتَ وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+  "audio": "/audio/dua/2.mp3",
+  "transliteration": "La ilahə illəllahu vəhdəhu la şərikə ləh, ləhul-mulku və ləhul-həmdu və huvə ala kulli şeyin qadir. Allahummə la maniə lima a'taytə, və la mu'tiyə lima mənə'tə, və la yənfəu zəl-cəddi minkəl-cədd",
+  "translation": "Allahdan başqa ibadətə layiq haqq məbud yoxdur, O, təkdir, Onun şəriki yoxdur. Mülk Onundur və həmd Onadır! O, hər şeyə qadirdir! Allahım! Sənin verdiyinə mane olacaq, vermədiyini də verəcək kimsə yoxdur. Varlı-imkanlının var-dövləti Sənin yanında ona heç bir fayda verməz (ona ancaq Sənə etdiyi itaət fayda verər).",
+  "reference": "Buxari: 844",
+  "hadith": {
+    "title": "Dua haqqında Hədis",
+    "arabic": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ وَرَّادٍ، كَاتِبِ الْمُغِيرَةِ بْنِ شُعْبَةَ قَالَ أَمْلَى عَلَىَّ الْمُغِيرَةُ بْنُ شُعْبَةَ فِي كِتَابٍ إِلَى مُعَاوِيَةَ أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَقُولُ فِي دُبُرِ كُلِّ صَلاَةٍ مَكْتُوبَةٍ ‏ \"‏ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهْوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ، اللَّهُمَّ لاَ مَانِعَ لِمَا أَعْطَيْتَ، وَلاَ مُعْطِيَ لِمَا مَنَعْتَ، وَلاَ يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ ‏\" ‏‏.‏ وَقَالَ شُعْبَةُ عَنْ عَبْدِ الْمَلِكِ بِهَذَا، وَعَنِ الْحَكَمِ عَنِ الْقَاسِمِ بْنِ مُخَيْمِرَةَ عَنْ وَرَّادٍ بِهَذَا‏.‏ وَقَالَ الْحَسَنُ الْجَدُّ غِنًى‏.‏",
+    "translation": "Muğira ibn Şubə (r.a) rəvayət edir ki, Peyğəmbər (s.a.s) hər fərz namazından sonra bu sözləri deyərdi."
+  },
+  "benefits": {
+    "title": "Faydaları",
+    "description": "Ruzi və Allahın köməyini istəmək üçün güclü dua.",
+    "points": [
+      "Ruzinin bərəkətli olması üçün.",
+      "Allahın qüdrətinə təslimiyyət.",
+      "Müsibətlərdən qorunmaq üçün."
+    ]
+  },
+  "when_to_recite": {
+    "title": "Nə vaxt oxunmalı",
+    "description": "Hər fərz namazından sonra.",
+    "points": [
+      "Namazı bitirdikdən dərhal sonra.",
+      "Səhər və axşam zikrlərində."
+    ]
+  },
+  "how_to_perform": {
+    "title": "Necə yerinə yetirilməli",
+    "description": "Namazdan sonra oturaq vəziyyətdə oxunur.",
+    "steps": [
+      "Salam verdikdən sonra oxumaq.",
+      "Mənasını düşünərək təkrarlamaq."
+    ]
+  },
+  "faq": [],
+  "related_duas": []
+}

@@ -1,0 +1,37 @@
+{
+  "dua_id": 154,
+  "title": "Evdən çıxarkən dua",
+  "category_tags": [],
+  "introduction": "",
+  "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+  "audio": "/audio/dua/154.mp3",
+  "transliteration": "Bismillah, təvəkkəltu ələllah, və la hövlə və la quvvətə illə billah",
+  "translation": "Allahın adı ilə! Allaha təvəkkül etdim. Güc və qüvvət yalnız Allahdadır.",
+  "reference": "Səhih (Albani). Əbu Davud: 5095",
+  "hadith": {
+    "title": "Dua haqqında Hədis",
+    "arabic": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْحَسَنِ الْخَثْعَمِيُّ، حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ، عَنِ ابْنِ جُرَيْجٍ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏\"‏ إِذَا خَرَجَ الرَّجُلُ مِنْ بَيْتِهِ فَقَالَ بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ ‏\"‏ ‏.‏ قَالَ ‏\"‏ يُقَالُ حِينَئِذٍ هُدِيتَ وَكُفِيتَ وَوُقِيتَ فَتَتَنَحَّى لَهُ الشَّيَاطِينُ فَيَقُولُ لَهُ شَيْطَانٌ آخَرُ كَيْفَ لَكَ بِرَجُلٍ قَدْ هُدِيَ وَكُفِيَ وَوُقِيَ ‏\"‏ ‏.‏",
+    "translation": "Peyğəmbər (s.a.s) buyurdu: “Kim evindən çıxarkən bu duanı deyərsə, ona deyilər: ‘Sənə hidayət verildi, sən qorundun və sənə (hər şey) kifayət edildi.’ Şeytan ondan uzaqlaşar.”"
+  },
+  "benefits": {
+    "title": "Faydaları",
+    "description": "Hidayət, kifayət və qorunma.",
+    "points": [
+      "Hidayət.",
+      "Qorunma.",
+      "Şeytanın uzaqlaşması."
+    ]
+  },
+  "when_to_recite": {
+    "title": "Nə vaxt oxunmalı",
+    "description": "Evdən çıxarkən.",
+    "points": []
+  },
+  "how_to_perform": {
+    "title": "Necə yerinə yetirilməli",
+    "description": "Qapıdan çıxanda oxumaq.",
+    "steps": []
+  },
+  "faq": [],
+  "related_duas": []
+}

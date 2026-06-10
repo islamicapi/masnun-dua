@@ -1,0 +1,40 @@
+{
+  "dua_id": 30,
+  "title": "İslamı qəbul edərkən edilən dua",
+  "category_tags": [],
+  "introduction": "Hər kəs İslamı qəbul edəndə Peyğəmbər (s.a.s) ona namazı öyrədər, sonra bu sözlərlə dua etməsini əmr edərdi:",
+  "arabic": "اَللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي وَارْزُقْنِي",
+  "audio": "/audio/dua/30.mp3",
+  "transliteration": "Allahumməğfir li, vərhəmni, vəhdini, və afini, vərzuqni",
+  "translation": "Allahım! Məni bağışla, mənə rəhm et, məni doğru yola yönəlt, mənə salamatlıq ver və mənə ruzi ver!",
+  "reference": "Müslim: 2697",
+  "hadith": {
+    "title": "Dua haqqında Hədis",
+    "arabic": "حَدَّثَنَا أَبُو كَامِلٍ الْجَحْدَرِيُّ، حَدَّثَنَا عَبْدُ الْوَاحِدِ، - يَعْنِي ابْنَ زِيَادٍ - حَدَّثَنَا أَبُو مَالِكٍ الأَشْجَعِيُّ عَنْ أَبِيهِ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُعَلِّمُ مَنْ أَسْلَمَ يَقُولُ ‏ \"‏ اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَارْزُقْنِي ‏\" ‏ ‏.‏",
+    "translation": "Peyğəmbər (s.a.s) dedi: Bu sözlər sənin həm dünyanı, həm də axirətini cəm edər."
+  },
+  "benefits": {
+    "title": "Faydaları",
+    "description": "Dünya və axirət xeyirlərini istəmək.",
+    "points": [
+      "Bağışlanma.",
+      "Hidayət.",
+      "Ruzi."
+    ]
+  },
+  "when_to_recite": {
+    "title": "Nə vaxt oxunmalı",
+    "description": "İki səcdə arasında və ya namazın sonunda.",
+    "points": [
+      "Namazda.",
+      "Dua edərkən."
+    ]
+  },
+  "how_to_perform": {
+    "title": "Necə yerinə yetirilməli",
+    "description": "Barmaqlarla sayıb dua etmək olar.",
+    "steps": []
+  },
+  "faq": [],
+  "related_duas": []
+}

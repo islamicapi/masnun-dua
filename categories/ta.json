@@ -1,0 +1,266 @@
+[
+    {
+        "name": "துஆவின் முக்கியத்துவம்",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 துணை வகைகள்"
+    },
+    {
+        "name": "துஆவின் சிறப்பு",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "துஆவின் நேரம்",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "துஆ ஏற்றுக்கொள்ளல்",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "காலை மற்றும் மாலை",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 துணை வகைகள்"
+    },
+    {
+        "name": "தூக்கம்",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 துணை வகைகள்"
+    },
+    {
+        "name": "ஆடை",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "வீடு",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 துணை வகைகள்"
+    },
+    {
+        "name": "கழிவறை",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "அழான் மற்றும் இகாமத்",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 துணை வகைகள்"
+    },
+    {
+        "name": "உளூ மற்றும் குளியல்",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 துணை வகைகள்"
+    },
+    {
+        "name": "மஸ்ஜிது",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 துணை வகைகள்"
+    },
+    {
+        "name": "தொழுகை",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 துணை வகைகள்"
+    },
+    {
+        "name": "விதிர் மற்றும் பிறவை",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 துணை வகைகள்"
+    },
+    {
+        "name": "கப்ரு / இறுதி சடங்கு",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 துணை வகைகள்"
+    },
+    {
+        "name": "நோன்பு",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "பயணம்",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "ஹஜ் மற்றும் உம்ரா",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "குர்பான்",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "தீமையிலிருந்து பாதுகாப்பு",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 துணை வகைகள்"
+    },
+    {
+        "name": "மன்னிப்பு",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 துணை வகைகள்"
+    },
+    {
+        "name": "திருமணம்",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 துணை வகைகள்"
+    },
+    {
+        "name": "குடும்பம்",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "கடன்",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "கவலை",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "ஆபத்து",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 துணை வகைகள்"
+    },
+    {
+        "name": "கண்டனம்/புகழ்",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 துணை வகைகள்"
+    },
+    {
+        "name": "நற்பண்பு",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 துணை வகைகள்"
+    },
+    {
+        "name": "கூட்டம்",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "உணவு",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 துணை வகைகள்"
+    },
+    {
+        "name": "விலங்குகள்",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "மழை/இயற்கை",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "நோய்",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 துணை வகைகள்"
+    },
+    {
+        "name": "ஜின்கள்/நோய்கள்",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 துணை வகைகள்"
+    },
+    {
+        "name": "குர்ஆனிய துஆ",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 துணை வகைகள்"
+    },
+    {
+        "name": "அல்லாஹ்வின் மகத்தான நாமம்",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "நபியின் துஆ",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "ஹதீஸிலுள்ள துஆக்கள்",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "சஹாபாக்களின் துஆக்கள்",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "மஸ்னூன் துஆக்கள்",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "மற்ற துஆக்கள்",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "எப்போது என்ன சொல்வது",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "ஈது",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 துணை வகை"
+    },
+    {
+        "name": "40 ரப்பனா துஆக்கள்",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 துணை வகை"
+    }
+]

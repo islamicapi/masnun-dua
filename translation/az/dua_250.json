@@ -1,0 +1,36 @@
+{
+  "dua_id": 250,
+  "title": "Namazdan sonra dua (İstiğfar)",
+  "category_tags": [],
+  "introduction": "Salamdan dərhal sonra üç dəfə:",
+  "arabic": "أَسْتَغْفِرُ اللَّهَ",
+  "audio": "/audio/dua/250.mp3",
+  "transliteration": "Əstəğfirullah",
+  "translation": "Allahdan bağışlanma diləyirəm.",
+  "reference": "Səhih Müslim: 591",
+  "hadith": {
+    "title": "Dua haqqında Hədis",
+    "arabic": "حَدَّثَنَا دَاوُدُ بْنُ رُشَيْدٍ، حَدَّثَنَا الْوَلِيدُ، عَنِ الأَوْزَاعِيِّ، عَنْ أَبِي عَمَّارٍ، - اسْمُهُ شَدَّادُ بْنُ عَبْدِ اللَّهِ - عَنْ أَبِي أَسْمَاءَ، عَنْ ثَوْبَانَ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا انْصَرَفَ مِنْ صَلاَتِهِ اسْتَغْفَرَ ثَلاَثًا وَقَالَ ‏ \"‏ اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ تَبَارَكْتَ ذَا الْجَلاَلِ وَالإِكْرَامِ ‏\" ‏ ‏.‏ قَالَ الْوَلِيدُ فَقُلْتُ لِلأَوْزَاعِيِّ كَيْفَ الاِسْتِغْفَارُ قَالَ تَقُولُ أَسْتَغْفِرُ اللَّهَ أَسْتَغْفِرُ اللَّهَ ‏.‏",
+    "translation": ""
+  },
+  "benefits": {
+    "title": "Faydaları",
+    "description": "Namazdakı əskikliklərin bağışlanması.",
+    "points": [
+      "İstiğfar.",
+      "Təmizlənmə."
+    ]
+  },
+  "when_to_recite": {
+    "title": "Nə vaxt oxunmalı",
+    "description": "Hər fərz namazın salamından dərhal sonra.",
+    "points": []
+  },
+  "how_to_perform": {
+    "title": "Necə yerinə yetirilməli",
+    "description": "3 dəfə deyilməli.",
+    "steps": []
+  },
+  "faq": [],
+  "related_duas": []
+}

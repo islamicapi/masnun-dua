@@ -1,0 +1,37 @@
+{
+  "dua_id": 201,
+  "title": "Rukuda dua (Bağışlanma duası)",
+  "category_tags": [],
+  "introduction": "",
+  "arabic": "سُبْحَانَكَ اَللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اَللَّهُمَّ اغْفِرْ لِي",
+  "audio": "/audio/dua/201.mp3",
+  "transliteration": "Subhanəkəllahummə rəbbəna və bihəmdik, Allahumməğfir li",
+  "translation": "Allahım! Sən paksan, müqəddəssən! Ey Rəbbimiz! Sənə həmd olsun! Allahım, məni bağışla!",
+  "reference": "[1] Buxari: 794 [2] Nəsr surəsi 110:3",
+  "hadith": {
+    "title": "Dua haqqında Hədis",
+    "arabic": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ مَنْصُورٍ، عَنْ أَبِي الضُّحَى، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قَالَتْ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقُولُ فِي رُكُوعِهِ وَسُجُودِهِ ‏ \"‏ سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي ‏\" ‏‏.‏",
+    "translation": "Aişə (r.a) rəvayət edir ki, Peyğəmbər (s.a.s) ruku və səcdələrində bu duanı tez-tez oxuyardı."
+  },
+  "benefits": {
+    "title": "Faydaları",
+    "description": "Namazda bağışlanma diləmək.",
+    "points": [
+      "Təsbeh.",
+      "Həmd.",
+      "Bağışlanma."
+    ]
+  },
+  "when_to_recite": {
+    "title": "Nə vaxt oxunmalı",
+    "description": "Ruku və səcdədə.",
+    "points": []
+  },
+  "how_to_perform": {
+    "title": "Necə yerinə yetirilməli",
+    "description": "Əyilərkən və ya səcdədə demək.",
+    "steps": []
+  },
+  "faq": [],
+  "related_duas": []
+}

@@ -1,0 +1,266 @@
+[
+    {
+        "name": "ความสำคัญของดุอา",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ความประเสริฐของดุอา",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "เวลาดุอา",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "การตอบรับดุอา",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "เช้าและเย็น",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "การนอนหลับ",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "เครื่องแต่งกาย",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "บ้าน",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ห้องน้ำ",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "อะซานและอิกอมะฮ์",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "การชำระล้างและอาบน้ำ",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "มัสยิด",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ละหมาด",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "วิตรและอื่นๆ",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "สุสาน / งานศพ",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ถือศีลอด",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "การเดินทาง",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ฮัจญ์และอุมเราะฮ์",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "การเชือดสัตว์บูชา",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "การป้องกันจากความชั่วร้าย",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "การอภัยโทษ",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "การแต่งงาน",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ครอบครัว",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "หนี้สิน",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ความวิตกกังวล",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "อันตราย",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "การตำหนิ/การสรรเสริญ",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "มารยาท",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "การชุมนุม",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "อาหาร",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "สัตว์",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ฝน/ธรรมชาติ",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ความเจ็บป่วย",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ญิน/โรคภัย",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ดุอาอัลกุรอาน",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "พระนามอันยิ่งใหญ่ของอัลลอฮ์",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ดุอาของนบี",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ดุอาจากหะดีษ",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ดุอาของซอฮาบะฮ์",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ดุอามัสนูน",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "ดุอาอื่นๆ",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "จะพูดอะไรเมื่อไหร่",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "อีด",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    },
+    {
+        "name": "40 ดุอาร็อบบานา",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 หมวดหมู่ย่อย"
+    }
+]

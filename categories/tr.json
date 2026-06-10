@@ -1,0 +1,266 @@
+[
+    {
+        "name": "Duanın Önemi",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 Alt Kategoriler"
+    },
+    {
+        "name": "Duanın Fazileti",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Dua Vakti",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Duanın Kabulü",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Sabah ve Akşam",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 Alt Kategoriler"
+    },
+    {
+        "name": "Uyku",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 Alt Kategoriler"
+    },
+    {
+        "name": "Giysiler",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Ev",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 Alt Kategoriler"
+    },
+    {
+        "name": "Tuvalet",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Ezan ve İkamet",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 Alt Kategoriler"
+    },
+    {
+        "name": "Abdest ve Gusül",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 Alt Kategoriler"
+    },
+    {
+        "name": "Cami",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 Alt Kategoriler"
+    },
+    {
+        "name": "Namaz",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 Alt Kategoriler"
+    },
+    {
+        "name": "Vitir ve Diğerleri",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 Alt Kategoriler"
+    },
+    {
+        "name": "Kabir / Cenaze",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 Alt Kategoriler"
+    },
+    {
+        "name": "Oruç",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Seyahat",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Hac ve Umre",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Kurban",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Kötülükten Korunma",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 Alt Kategoriler"
+    },
+    {
+        "name": "Bağışlanma",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 Alt Kategoriler"
+    },
+    {
+        "name": "Nikâh",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 Alt Kategoriler"
+    },
+    {
+        "name": "Aile",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Borç",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Kaygı",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Tehlike",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 Alt Kategoriler"
+    },
+    {
+        "name": "Kınama/Övgü",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 Alt Kategoriler"
+    },
+    {
+        "name": "Adab",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 Alt Kategoriler"
+    },
+    {
+        "name": "Toplantı",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Yemek",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 Alt Kategoriler"
+    },
+    {
+        "name": "Hayvanlar",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Yağmur/Doğa",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Hastalık",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 Alt Kategoriler"
+    },
+    {
+        "name": "Cin/Hastalıklar",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 Alt Kategoriler"
+    },
+    {
+        "name": "Kuranik Dua",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 Alt Kategoriler"
+    },
+    {
+        "name": "Allah'ın En Büyük İsmi",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Peygamberin Duası",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Hadis Duaları",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Sahabe Duaları",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Meşru Dualar",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Diğer Dualar",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Ne Zaman Ne Söylenir",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "Bayram",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 Alt Kategori"
+    },
+    {
+        "name": "40 Rabbena Duası",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 Alt Kategori"
+    }
+]

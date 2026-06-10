@@ -1,0 +1,710 @@
+[
+    {
+        "id": 1,
+        "title": "Il-qaddej jiddependi fuq Sidu",
+        "category": "duas-importance",
+        "dua-ids": [1, 2, 3]
+    },
+    {
+        "id": 2,
+        "title": "L-iktar ħaġa importanti biex titlob lil Allah",
+        "category": "duas-importance",
+        "dua-ids": [4, 5, 6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+        "id": 3,
+        "title": "Itlob il-ġenna u protezzjoni min in-nar",
+        "category": "duas-importance",
+        "dua-ids": [13, 14]
+    },
+    {
+        "id": 4,
+        "title": "Dua biex tibqa' sod fuq id-din",
+        "category": "duas-importance",
+        "dua-ids": [15, 16, 922]
+    },
+    {
+        "id": 5,
+        "title": "Dua għal riżultat tajjeb fl-azzjonijiet kollha",
+        "category": "duas-importance",
+        "dua-ids": [17]
+    },
+    {
+        "id": 6,
+        "title": "Nitolbu kull ġid li Allah jista' jagħti",
+        "category": "duas-importance",
+        "dua-ids": [18, 19]
+    },
+    {
+        "id": 7,
+        "title": "Kenn mill-biża', l-iżżarjar, il-konsegwenzi ħżiena u l-ferħ tal-għadu",
+        "category": "duas-importance",
+        "dua-ids": [20]
+    },
+    {
+        "id": 8,
+        "title": "Il-virtù tat-Tasbih, Tahmid, Tahlil u Takbir",
+        "category": "duas-excellence",
+        "dua-ids": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33]
+    },
+    {
+        "id": 9,
+        "title": "Drabi u postijiet meta d-dua tiġi milqugħa",
+        "category": "time-of-dua",
+        "dua-ids": [34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62]
+    },
+    {
+        "id": 10,
+        "title": "Dawk li d-dua tagħhom tiġi milqugħa",
+        "category": "dua-acceptance",
+        "dua-ids": [63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76]
+    },
+    {
+        "id": 11,
+        "title": "Il-virtù tad-dua filgħodu u fil-għaxija",
+        "category": "morning-and-evening",
+        "dua-ids": [77]
+    },
+    {
+        "id": 12,
+        "title": "Adhkar tal-Għodu u tal-Għaxija",
+        "category": "morning-and-evening",
+        "dua-ids": [78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 862, 864, 866, 1001]
+    },
+    {
+        "id": 13,
+        "title": "Dhikr fi stat ta' għaġla",
+        "category": "morning-and-evening",
+        "dua-ids": [111, 112, 113, 114, 863, 865, 867]
+    },
+    {
+        "id": 14,
+        "title": "Qabel torqod",
+        "category": "sleep",
+        "dua-ids": [115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137]
+    },
+    {
+        "id": 15,
+        "title": "Wara li tqum",
+        "category": "sleep",
+        "dua-ids": [138, 139, 140, 141, 142, 143, 144, 145]
+    },
+    {
+        "id": 16,
+        "title": "Dua relatati mal-ilbies",
+        "category": "cloths",
+        "dua-ids": [146, 147, 148, 149, 150, 151, 152, 153]
+    },
+    {
+        "id": 17,
+        "title": "Meta titlaq mid-dar",
+        "category": "home",
+        "dua-ids": [154, 155, 156]
+    },
+    {
+        "id": 18,
+        "title": "Meta tidħol id-dar",
+        "category": "home",
+        "dua-ids": [157, 158, 159]
+    },
+    {
+        "id": 19,
+        "title": "Dua relatati mal-kamra tal-banju",
+        "category": "toilet",
+        "dua-ids": [160, 161]
+    },
+    {
+        "id": 20,
+        "title": "Dua waqt li tisma' l-adhan",
+        "category": "adhaan-and-iqamah",
+        "dua-ids": [162, 163]
+    },
+    {
+        "id": 21,
+        "title": "Dua wara l-adhan",
+        "category": "adhaan-and-iqamah",
+        "dua-ids": [164, 165]
+    },
+    {
+        "id": 22,
+        "title": "Dua bejn l-Adhan u l-Iqamah",
+        "category": "adhaan-and-iqamah",
+        "dua-ids": [166, 167]
+    },
+    {
+        "id": 23,
+        "title": "Dua għall-Imam u l-Mu'adhdhin",
+        "category": "adhaan-and-iqamah",
+        "dua-ids": [168]
+    },
+    {
+        "id": 24,
+        "title": "Meta tibda l-abluzzjoni",
+        "category": "ablution-and-bath",
+        "dua-ids": [169]
+    },
+    {
+        "id": 25,
+        "title": "Wara li tlesti l-abluzzjoni",
+        "category": "ablution-and-bath",
+        "dua-ids": [170, 171, 172]
+    },
+    {
+        "id": 26,
+        "title": "Sejjer lejn il-moskea",
+        "category": "mosque",
+        "dua-ids": [173, 174]
+    },
+    {
+        "id": 27,
+        "title": "Tidħol fil-moskea",
+        "category": "mosque",
+        "dua-ids": [175, 176, 177, 178]
+    },
+    {
+        "id": 28,
+        "title": "Toħroġ mill-moskea",
+        "category": "mosque",
+        "dua-ids": [179, 180, 181, 182, 183]
+    },
+    {
+        "id": 29,
+        "title": "Tħabbir ta' affarijiet mitlufa fil-moskea",
+        "category": "mosque",
+        "dua-ids": [184]
+    },
+    {
+        "id": 30,
+        "title": "Kummerċ fil-moskea",
+        "category": "mosque",
+        "dua-ids": [185]
+    },
+    {
+        "id": 31,
+        "title": "Dua wara t-Takbir (Bidu tat-talb)",
+        "category": "salah",
+        "dua-ids": [186, 187, 188, 189, 190, 191, 192, 872]
+    },
+    {
+        "id": 32,
+        "title": "Jekk tiġi affettwat minn wswas fit-talb jew fil-qari",
+        "category": "salah",
+        "dua-ids": [193]
+    },
+    {
+        "id": 33,
+        "title": "Dua fir-ruku",
+        "category": "salah",
+        "dua-ids": [194, 195, 196, 197, 198, 199, 200, 201, 871, 873]
+    },
+    {
+        "id": 34,
+        "title": "Meta tqum mir-ruku",
+        "category": "salah",
+        "dua-ids": [202, 203]
+    },
+    {
+        "id": 35,
+        "title": "Dua waqt li tkun fir-ruku",
+        "category": "salah",
+        "dua-ids": [204, 205, 206, 207, 208, 209, 874, 876]
+    },
+    {
+        "id": 36,
+        "title": "Dua fis-sujud",
+        "category": "salah",
+        "dua-ids": [210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221]
+    },
+    {
+        "id": 37,
+        "title": "Dua bejn iż-żewġ prosternazzjonijiet",
+        "category": "salah",
+        "dua-ids": [222, 223]
+    },
+    {
+        "id": 38,
+        "title": "Prosternazzjoni minħabba l-qari tal-Qur'an",
+        "category": "salah",
+        "dua-ids": [224, 225, 226, 227]
+    },
+    {
+        "id": 39,
+        "title": "It-Tashahhud",
+        "category": "salah",
+        "dua-ids": [228, 868, 869]
+    },
+    {
+        "id": 40,
+        "title": "Salutazzjonijiet fuq il-Profeta (ﷺ) wara t-tashahhud",
+        "category": "salah",
+        "dua-ids": [229, 230]
+    },
+    {
+        "id": 41,
+        "title": "Dua wara l-aħħar tashahhud u qabel is-salam",
+        "category": "salah",
+        "dua-ids": [231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 875]
+    },
+    {
+        "id": 42,
+        "title": "Dua fit-talb",
+        "category": "salah",
+        "dua-ids": [246, 870]
+    },
+    {
+        "id": 43,
+        "title": "Dua wara l-Fajr u l-Maghrib",
+        "category": "salah",
+        "dua-ids": [247, 248, 249]
+    },
+    {
+        "id": 44,
+        "title": "Dhikr masnun wara t-talb obbligatorju",
+        "category": "salah",
+        "dua-ids": [250, 251, 252, 253, 254, 255]
+    },
+    {
+        "id": 45,
+        "title": "Dua wara s-salam",
+        "category": "salah",
+        "dua-ids": [256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268]
+    },
+    {
+        "id": 46,
+        "title": "Dua wara t-talb tal-Fajr",
+        "category": "salah",
+        "dua-ids": [269, 270]
+    },
+    {
+        "id": 47,
+        "title": "Dua oħrajn relatati mat-talb",
+        "category": "salah",
+        "dua-ids": [271, 272]
+    },
+    {
+        "id": 48,
+        "title": "Dua biex tibda t-talb tat-Tahajjud",
+        "category": "witr-and-other",
+        "dua-ids": [273, 877, 878]
+    },
+    {
+        "id": 49,
+        "title": "Dua tat-talb tal-Witr",
+        "category": "witr-and-other",
+        "dua-ids": [274, 275, 276]
+    },
+    {
+        "id": 50,
+        "title": "Is-Suri li l-Profeta (ﷺ) kien jaqra fit-talb tal-Witr",
+        "category": "witr-and-other",
+        "dua-ids": [277]
+    },
+    {
+        "id": 51,
+        "title": "Dua Qunut",
+        "category": "witr-and-other",
+        "dua-ids": [278, 279, 280]
+    },
+    {
+        "id": 52,
+        "title": "Talb tat-Tahajjud (Qiyam Al Layl)",
+        "category": "witr-and-other",
+        "dua-ids": [281, 282]
+    },
+    {
+        "id": 53,
+        "title": "Xi talbiet speċjali",
+        "category": "witr-and-other",
+        "dua-ids": [283, 284]
+    },
+    {
+        "id": 54,
+        "title": "Affarijiet li għandhom isiru għall-mejjet",
+        "category": "grave-funeral",
+        "dua-ids": [285]
+    },
+    {
+        "id": 55,
+        "title": "Biex tiddifna l-mejjet",
+        "category": "grave-funeral",
+        "dua-ids": [286, 287, 288, 289]
+    },
+    {
+        "id": 56,
+        "title": "Dua għaż-żjara tal-oqbra",
+        "category": "grave-funeral",
+        "dua-ids": [290, 291, 292, 293]
+    },
+    {
+        "id": 57,
+        "title": "Talbiet tal-funeral",
+        "category": "grave-funeral",
+        "dua-ids": [294, 295, 296, 297, 298, 299, 300, 301, 302, 303]
+    },
+    {
+        "id": 58,
+        "title": "Dua fil-funeral tat-tifel",
+        "category": "grave-funeral",
+        "dua-ids": [304, 305, 306, 307, 308, 309]
+    },
+    {
+        "id": 59,
+        "title": "Dua li jinqraw fi Ramadan",
+        "category": "fasting",
+        "dua-ids": [310, 311, 312, 313, 314, 315, 316, 317]
+    },
+    {
+        "id": 60,
+        "title": "Dua għall-musafir",
+        "category": "travel",
+        "dua-ids": [318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 879]
+    },
+    {
+        "id": 61,
+        "title": "Dua għall-ħajjiġin",
+        "category": "hajj-and-umrah",
+        "dua-ids": [336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891]
+    },
+    {
+        "id": 62,
+        "title": "Dua għal min jissagrifikaw",
+        "category": "sacrifice",
+        "dua-ids": [346, 347, 348, 349, 350]
+    },
+    {
+        "id": 63,
+        "title": "Dua biex tkeċċi x-xitan u l-wswas tiegħu",
+        "category": "evil-protection",
+        "dua-ids": [351, 352, 353, 354, 355, 356, 357, 358, 359]
+    },
+    {
+        "id": 64,
+        "title": "Talbiet għas-sigurtà tat-tfal",
+        "category": "evil-protection",
+        "dua-ids": [360, 361, 362, 363]
+    },
+    {
+        "id": 65,
+        "title": "Talbiet oħrajn relatati mal-ħażen",
+        "category": "evil-protection",
+        "dua-ids": [364, 365, 366, 367, 368]
+    },
+    {
+        "id": 66,
+        "title": "Jekk tħoss waswasa (sferament ħażen) f'qalbek",
+        "category": "evil-protection",
+        "dua-ids": [369, 370, 371, 372]
+    },
+    {
+        "id": 67,
+        "title": "Kenn mill-ħżunija tad-Dajjal",
+        "category": "evil-protection",
+        "dua-ids": [373]
+    },
+    {
+        "id": 68,
+        "title": "Meta tinkabbar",
+        "category": "evil-protection",
+        "dua-ids": [374, 375, 376]
+    },
+    {
+        "id": 69,
+        "title": "L-aħjar talba għall-maħfra - Sayyidul Istighfar",
+        "category": "forgiveness",
+        "dua-ids": [382]
+    },
+    {
+        "id": 70,
+        "title": "Istighfar li jissemma fil-Hadith",
+        "category": "forgiveness",
+        "dua-ids": [377, 378, 379, 380, 381, 920, 921, 932, 935, 936, 937, 938, 940, 957, 958, 959, 960, 961, 962, 963, 964]
+    },
+    {
+        "id": 71,
+        "title": "Istighfar li jissemma fil-Qur'an",
+        "category": "forgiveness",
+        "dua-ids": [939, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956]
+    },
+    {
+        "id": 72,
+        "title": "Kliem il-Qur'an u l-Hadith dwar it-tawba",
+        "category": "forgiveness",
+        "dua-ids": [383, 384, 385, 386, 387, 388, 389]
+    },
+    {
+        "id": 73,
+        "title": "Sermon taż-żwieġ",
+        "category": "marriage",
+        "dua-ids": [390]
+    },
+    {
+        "id": 74,
+        "title": "Blessings wara ż-żwieġ",
+        "category": "marriage",
+        "dua-ids": [391, 392, 393, 394, 395]
+    },
+    {
+        "id": 75,
+        "title": "Dua relatati mat-tarbija ġdida",
+        "category": "marriage",
+        "dua-ids": [396, 397]
+    },
+    {
+        "id": 76,
+        "title": "Dua relatati mal-familja",
+        "category": "family",
+        "dua-ids": [398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 892]
+    },
+    {
+        "id": 77,
+        "title": "Dua biex issalda d-dejn",
+        "category": "debt",
+        "dua-ids": [412, 413, 414, 415, 416, 417, 418, 419, 458, 459, 899]
+    },
+    {
+        "id": 78,
+        "title": "Dua għal min qiegħed f'diffikultà",
+        "category": "anxiety",
+        "dua-ids": [420, 421, 422, 423, 424, 425, 426, 427, 893, 894, 895]
+    },
+    {
+        "id": 79,
+        "title": "Dua fi żmien id-disperazzjoni",
+        "category": "danger",
+        "dua-ids": [428, 429]
+    },
+    {
+        "id": 80,
+        "title": "Dua fi żmien il-biża' mill-ħsara",
+        "category": "danger",
+        "dua-ids": [430, 431, 432]
+    },
+    {
+        "id": 81,
+        "title": "Dua li jinqraw meta tkun f'periklu",
+        "category": "danger",
+        "dua-ids": [433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449]
+    },
+    {
+        "id": 82,
+        "title": "Dua relatati mal-gwerra",
+        "category": "danger",
+        "dua-ids": [896, 897, 900, 901, 902]
+    },
+    {
+        "id": 83,
+        "title": "Dua li jinqraw fil-kondanna u fit-tifħir",
+        "category": "condemnationpraise",
+        "dua-ids": [450, 451, 452]
+    },
+    {
+        "id": 84,
+        "title": "Dua li jinqraw għall-ġid tal-oħrajn",
+        "category": "condemnationpraise",
+        "dua-ids": [453, 454, 455, 456, 457, 460, 461, 898]
+    },
+    {
+        "id": 85,
+        "title": "Etiketta fl-għatsa u l-bwieħ",
+        "category": "manners",
+        "dua-ids": [462, 463, 464, 465, 466, 467]
+    },
+    {
+        "id": 86,
+        "title": "Dua għall-għatsa",
+        "category": "manners",
+        "dua-ids": [468, 469, 470, 471, 472, 473]
+    },
+    {
+        "id": 87,
+        "title": "Dua fi tmiem il-laqgħa",
+        "category": "manners",
+        "dua-ids": [474, 475]
+    },
+    {
+        "id": 88,
+        "title": "Dua meta tara xi ħaġa pjaċevoli jew ta' ħsara",
+        "category": "manners",
+        "dua-ids": [476, 477]
+    },
+    {
+        "id": 89,
+        "title": "Dua dwar it-tifħir",
+        "category": "manners",
+        "dua-ids": [478, 479]
+    },
+    {
+        "id": 90,
+        "title": "Etiketta tat-tislima",
+        "category": "manners",
+        "dua-ids": [480, 481, 904]
+    },
+    {
+        "id": 91,
+        "title": "Dua dwar mġibiet u etiketti varji",
+        "category": "manners",
+        "dua-ids": [482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 903]
+    },
+    {
+        "id": 92,
+        "title": "Dua għal persuna fil-laqgħa",
+        "category": "gathering",
+        "dua-ids": [492, 493, 494, 495, 496]
+    },
+    {
+        "id": 93,
+        "title": "Etiketta tal-ikel u x-xorb",
+        "category": "food",
+        "dua-ids": [497]
+    },
+    {
+        "id": 94,
+        "title": "Talbiet fil-bidu tal-ikla",
+        "category": "food",
+        "dua-ids": [498, 499]
+    },
+    {
+        "id": 95,
+        "title": "Jekk tinsa ssemmi isem Allah fil-bidu",
+        "category": "food",
+        "dua-ids": [500]
+    },
+    {
+        "id": 96,
+        "title": "Dua bejn l-ikel u x-xorb",
+        "category": "food",
+        "dua-ids": [501]
+    },
+    {
+        "id": 97,
+        "title": "Dua fi tmiem l-ikla",
+        "category": "food",
+        "dua-ids": [502, 503, 504, 505, 506, 905, 906]
+    },
+    {
+        "id": 98,
+        "title": "Dua tal-mistieden għall-ospitant",
+        "category": "food",
+        "dua-ids": [507, 508, 509]
+    },
+    {
+        "id": 99,
+        "title": "Dua relatati mal-annimali",
+        "category": "animals",
+        "dua-ids": [510, 511, 512, 513, 514, 515]
+    },
+    {
+        "id": 100,
+        "title": "Dua relatati man-natura",
+        "category": "rainnature",
+        "dua-ids": [516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 907, 908, 909, 910, 911, 912]
+    },
+    {
+        "id": 101,
+        "title": "Dua għall-persuna morda",
+        "category": "sickness",
+        "dua-ids": [531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 913, 914, 915, 916, 917, 918]
+    },
+    {
+        "id": 102,
+        "title": "Dua għall-mejjet",
+        "category": "sickness",
+        "dua-ids": [551, 552]
+    },
+    {
+        "id": 103,
+        "title": "Dua relatati mal-għajn ħażina",
+        "category": "sickness",
+        "dua-ids": [553, 554, 555, 556, 557, 558, 919]
+    },
+    {
+        "id": 104,
+        "title": "X'għandu jsir fit-trattament tal-ġinn, is-siħir u l-mard",
+        "category": "jinndiseases",
+        "dua-ids": [559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578]
+    },
+    {
+        "id": 105,
+        "title": "X'għandu jsir wara li l-pussess jiġi kkonfermat",
+        "category": "jinndiseases",
+        "dua-ids": [579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593]
+    },
+    {
+        "id": 106,
+        "title": "Dua tal-maħkum",
+        "category": "quranic-dua",
+        "dua-ids": [594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 1000]
+    },
+    {
+        "id": 107,
+        "title": "Dua biex tfittex il-maħfra",
+        "category": "quranic-dua",
+        "dua-ids": [604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 924]
+    },
+    {
+        "id": 108,
+        "title": "Dua ġenerali",
+        "category": "quranic-dua",
+        "dua-ids": [618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634]
+    },
+    {
+        "id": 109,
+        "title": "Dua oħrajn",
+        "category": "quranic-dua",
+        "dua-ids": [635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676]
+    },
+    {
+        "id": 110,
+        "title": "Dua bl-isem ta' Allah",
+        "category": "greatest-name-of-allah",
+        "dua-ids": [677, 678, 679, 680, 681, 682, 683]
+    },
+    {
+        "id": 111,
+        "title": "Il-mod kif il-Profeti u l-Messaġġiera kienu jitolbu",
+        "category": "prophets-dua",
+        "dua-ids": [684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694]
+    },
+    {
+        "id": 112,
+        "title": "Kif il-Profeta (ﷺ) u l-Kompanji tiegħu kienu jagħmlu dua",
+        "category": "duas-of-hadith",
+        "dua-ids": [695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 923]
+    },
+    {
+        "id": 113,
+        "title": "Dwar Muhammad (ﷺ) u l-Kompanji tiegħu",
+        "category": "duas-of-sahaba",
+        "dua-ids": [784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801]
+    },
+    {
+        "id": 114,
+        "title": "Xi dua msemmija fil-hadith",
+        "category": "masnun-duas",
+        "dua-ids": [802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816]
+    },
+    {
+        "id": 115,
+        "title": "Dua dwar suġġetti varji",
+        "category": "other-duas",
+        "dua-ids": [817, 818, 819, 820, 821, 822, 823, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 925]
+    },
+    {
+        "id": 116,
+        "title": "Sentenzi tas-Sunnah ta' kuljum",
+        "category": "when-to-say-what",
+        "dua-ids": [840, 841, 842, 843, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861]
+    },
+    {
+        "id": 117,
+        "title": "Dua li jinqraw fil-jum tal-Eid",
+        "category": "eid",
+        "dua-ids": [926, 927, 928, 929]
+    },
+    {
+        "id": 118,
+        "title": "Dua Rabbana",
+        "category": "40-rabbana-duas",
+        "dua-ids": [930, 931, 933, 934, 941, 965, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999]
+    }
+]

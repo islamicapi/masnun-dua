@@ -1,0 +1,266 @@
+[
+    {
+        "name": "Pentingnya Doa",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 Subkategori"
+    },
+    {
+        "name": "Keutamaan Doa",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Waktu Berdoa",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Penerimaan Doa",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Pagi & Sore",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 Subkategori"
+    },
+    {
+        "name": "Tidur",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 Subkategori"
+    },
+    {
+        "name": "Pakaian",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Rumah",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 Subkategori"
+    },
+    {
+        "name": "Toilet",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Adzan & Iqamah",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 Subkategori"
+    },
+    {
+        "name": "Wudhu & Mandi",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 Subkategori"
+    },
+    {
+        "name": "Masjid",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 Subkategori"
+    },
+    {
+        "name": "Shalat",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 Subkategori"
+    },
+    {
+        "name": "Witir & Lainnya",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 Subkategori"
+    },
+    {
+        "name": "Kubur / Jenazah",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 Subkategori"
+    },
+    {
+        "name": "Puasa",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Perjalanan",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Haji & Umrah",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Kurban",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Perlindungan Buruk",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 Subkategori"
+    },
+    {
+        "name": "Pengampunan",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 Subkategori"
+    },
+    {
+        "name": "Pernikahan",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 Subkategori"
+    },
+    {
+        "name": "Keluarga",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Hutang",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Kecemasan",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Bahaya",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 Subkategori"
+    },
+    {
+        "name": "Kecaman/Pujian",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 Subkategori"
+    },
+    {
+        "name": "Adab",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 Subkategori"
+    },
+    {
+        "name": "Majelis",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Makanan & Minuman",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 Subkategori"
+    },
+    {
+        "name": "Hewan",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Hujan/Alam",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Sakit",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 Subkategori"
+    },
+    {
+        "name": "Jin/Penyakit",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 Subkategori"
+    },
+    {
+        "name": "Doa Al-Quran",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 Subkategori"
+    },
+    {
+        "name": "Nama Allah Teragung",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Doa Nabi",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Doa Hadits",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Doa Sahabat",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Doa Masnun",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Doa Lainnya",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Kapan mengucap apa",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "Idul Fitri",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 Subkategori"
+    },
+    {
+        "name": "40 Doa Rabbana",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 Subkategori"
+    }
+]

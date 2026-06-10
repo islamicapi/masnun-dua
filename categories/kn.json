@@ -1,0 +1,266 @@
+[
+    {
+        "name": "ದುವಾದ ಮಹತ್ವ",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ದುವಾದ ಶ್ರೇಷ್ಠತೆ",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ದುವಾದ ಸಮಯ",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ದುವಾ ಸ್ವೀಕಾರ",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಾಯಂಕಾಲ",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ನಿದ್ರೆ",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಬಟ್ಟೆಗಳು",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಮನೆ",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಶೌಚಾಲಯ",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಅಜಾನ್ ಮತ್ತು ಇಕಾಮಾ",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ವುಝೂ ಮತ್ತು ಸ್ನಾನ",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಮಸೀದಿ",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಸಲಾಹ್",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ವಿತ್ರ್ ಮತ್ತು ಇತರ",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಸಮಾಧಿ / ಅಂತ್ಯಕ್ರಿಯೆ",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಉಪವಾಸ",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಪ್ರಯಾಣ",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಹಜ್ ಮತ್ತು ಉಮ್ರಾ",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಕುರ್ಬಾನಿ",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ದುಷ್ಟತನದಿಂದ ರಕ್ಷಣೆ",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಕ್ಷಮೆ",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಮದುವೆ",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಕುಟುಂಬ",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಸಾಲ",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಆತಂಕ",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಪ್ರಮಾದ",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಖಂಡನೆ/ಪ್ರಶಂಸೆ",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಶಿಷ್ಟಾಚಾರ",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಸಭೆ",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಆಹಾರ ಮತ್ತು ಪಾನೀಯ",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಪ್ರಾಣಿಗಳು",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಮಳೆ/ಪ್ರಕೃತಿ",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಕಾಯಿಲೆ",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಜಿನ್/ರೋಗಗಳು",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಕುರಾನ್ ದುವಾ",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 ಉಪವರ್ಗಗಳು"
+    },
+    {
+        "name": "ಅಲ್ಲಾಹನ ಶ್ರೇಷ್ಠ ಹೆಸರು",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಪ್ರವಾದಿಯ ದುವಾ",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಹದೀಸ್ ದುವಾ",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಸಹಾಬಾ ದುವಾ",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಮಸ್ರೂನ್ ದುವಾ",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಇತರ ದುವಾಗಳು",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಯಾವಾಗ ಏನು ಹೇಳಬೇಕು",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "ಈದ್",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    },
+    {
+        "name": "40 ರಬ್ಬಾನಾ ದುವಾ",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 ಉಪವರ್ಗ"
+    }
+]

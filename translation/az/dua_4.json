@@ -1,0 +1,43 @@
+{
+  "dua_id": 4,
+  "title": "Hidayət duası (Fatihə surəsi)",
+  "category_tags": [],
+  "introduction": "",
+  "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+  "audio": "/audio/dua/4.mp3",
+  "transliteration": "İyyakə nə'budu və iyyakə nəstəin",
+  "translation": "Biz yalnız Sənə ibadət edirik və yalnız Səndən kömək diləyirik!",
+  "reference": "Fatihə surəsi 1:5",
+  "hadith": {
+    "title": "",
+    "arabic": "",
+    "translation": ""
+  },
+  "benefits": {
+    "title": "Faydaları",
+    "description": "İbadət və kömək istəmənin əsası.",
+    "points": [
+      "Tövhidin təsdiqi.",
+      "Hər işdə Allahdan kömək istəmək.",
+      "Düzgün yola yönəlmək."
+    ]
+  },
+  "when_to_recite": {
+    "title": "Nə vaxt oxunmalı",
+    "description": "Hər namazda və hər dua edərkən.",
+    "points": [
+      "Namazın hər rükətində.",
+      "Çətinlik zamanı."
+    ]
+  },
+  "how_to_perform": {
+    "title": "Necə yerinə yetirilməli",
+    "description": "Namaz qılarkən oxunur.",
+    "steps": [
+      "Fatihə surəsinin tərkibində oxunur.",
+      "Mənasını düşünərək oxumaq çox vacibdir."
+    ]
+  },
+  "faq": [],
+  "related_duas": []
+}

@@ -1,0 +1,266 @@
+[
+    {
+        "name": "ຄວາມສໍາຄັນຂອງດູອາ",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ຄວາມປະເສີດຂອງດູອາ",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ເວລາຂອງດູອາ",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການຕອບຮັບດູອາ",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ຕອນເຊົ້າ ແລະ ຕອນແລງ",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການນອນ",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ເຄື່ອງນຸ່ງ",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ເຮືອນ",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ຫ້ອງນ້ໍາ",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ອາຊານ ແລະ ອິກໍາມະ",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການອາບນ້ໍາລະມານ",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ມັດສະຍິດ",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ລະມານ",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ວິດເຕີ ແລະ ອື່ນໆ",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ຂຸມຝັງສົບ / ງານສົບ",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການຖືສິນອົດເຂົ້າ",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການເດີນທາງ",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ຮັດຈີ ແລະ ອຸມເຣາະ",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການເສຍສະລະ",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການປ້ອງກັນຈາກສິ່ງຊົ່ວຮ້າຍ",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການອະໄພ",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການແຕ່ງງານ",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ຄອບຄົວ",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ໜີ້ສິນ",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ຄວາມວິຕົກກັງວົນ",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ອັນຕະລາຍ",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການຕໍາໜິ/ການຊົມເຊີຍ",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ມາລະຍາດ",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການຊຸມນຸມ",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ອາຫານ ແລະ ເຄື່ອງດື່ມ",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ສັດ",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ຝົນ/ທໍາມະຊາດ",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ການເຈັບປ່ວຍ",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ຈິນ/ພະຍາດ",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ດູອາຈາກກຸຣອານ",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ພະນາມທີ່ຍິ່ງໃຫຍ່ທີ່ສຸດຂອງອັນລໍ",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ດູອາຂອງລໍຊູນ",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ດູອາຈາກຮາດິດ",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ດູອາຂອງຊໍຮາບະ",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ດູອາລາມານ",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ດູອາອື່ນໆ",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ເວລາໃດຄວນເວົ້າຫຍັງ",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "ອີດ",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    },
+    {
+        "name": "40 ຣັບບານາດູອາ",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 ໝວດຍ່ອຍ"
+    }
+]

@@ -1,0 +1,266 @@
+[
+    {
+        "name": "祈りの重要性",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7つのサブカテゴリ"
+    },
+    {
+        "name": "祈りの卓越性",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "祈りの時間",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "祈りの受容",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "朝と夕方",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3つのサブカテゴリ"
+    },
+    {
+        "name": "睡眠",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2つのサブカテゴリ"
+    },
+    {
+        "name": "衣服",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "家庭",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2つのサブカテゴリ"
+    },
+    {
+        "name": "トイレ",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "アザーンとイカマ",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4つのサブカテゴリ"
+    },
+    {
+        "name": "ウドゥと入浴",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2つのサブカテゴリ"
+    },
+    {
+        "name": "モスク",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5つのサブカテゴリ"
+    },
+    {
+        "name": "サラー（礼拝）",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17のサブカテゴリ"
+    },
+    {
+        "name": "ウィトルとその他",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6つのサブカテゴリ"
+    },
+    {
+        "name": "墓 / 葬儀",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5つのサブカテゴリ"
+    },
+    {
+        "name": "断食",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "旅行",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "ハッジとウムラ",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "犠牲",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "悪からの保護",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6つのサブカテゴリ"
+    },
+    {
+        "name": "許し",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4つのサブカテゴリ"
+    },
+    {
+        "name": "結婚",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3つのサブカテゴリ"
+    },
+    {
+        "name": "家族",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "借金",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "不安",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "危険",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4つのサブカテゴリ"
+    },
+    {
+        "name": "非難/賞賛",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2つのサブカテゴリ"
+    },
+    {
+        "name": "マナー",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7つのサブカテゴリ"
+    },
+    {
+        "name": "集まり",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "食べ物と飲み物",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6つのサブカテゴリ"
+    },
+    {
+        "name": "動物",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "雨/自然",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "病気",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3つのサブカテゴリ"
+    },
+    {
+        "name": "ジン/病症",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2つのサブカテゴリ"
+    },
+    {
+        "name": "クルアーンの祈り",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4つのサブカテゴリ"
+    },
+    {
+        "name": "アッラーの最も偉大な名前",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "預言者の祈り",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "ハディースの祈り",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "サハーバの祈り",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "マスヌーンの祈り",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "その他の祈り",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "いつ何を言うべきか",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "イード",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1つのサブカテゴリ"
+    },
+    {
+        "name": "40のラッバーナの祈り",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1つのサブカテゴリ"
+    }
+]

@@ -1,0 +1,266 @@
+[
+    {
+        "name": "חשיבות התפילה",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 תת-קטגוריות"
+    },
+    {
+        "name": "מצוינות התפילה",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "זמן התפילה",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "קבלת התפילה",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "בוקר וערב",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 תת-קטגוריות"
+    },
+    {
+        "name": "שינה",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 תת-קטגוריות"
+    },
+    {
+        "name": "בגדים",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "בית",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 תת-קטגוריות"
+    },
+    {
+        "name": "שירותים",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "אדאן ואיקאמה",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 תת-קטגוריות"
+    },
+    {
+        "name": "טהרה ורחצה",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 תת-קטגוריות"
+    },
+    {
+        "name": "מסגד",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 תת-קטגוריות"
+    },
+    {
+        "name": "סלאח",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 תת-קטגוריות"
+    },
+    {
+        "name": "וויטר ואחרים",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 תת-קטגוריות"
+    },
+    {
+        "name": "קבר / הלוויה",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 תת-קטגוריות"
+    },
+    {
+        "name": "צום",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "נסיעות",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "חג' ועומרה",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "קורבן",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "הגנה מרשע",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 תת-קטגוריות"
+    },
+    {
+        "name": "סליחה",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 תת-קטגוריות"
+    },
+    {
+        "name": "נישואין",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 תת-קטגוריות"
+    },
+    {
+        "name": "משפחה",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "חוב",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "חרדה",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "סכנה",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 תת-קטגוריות"
+    },
+    {
+        "name": "גינוי/שבח",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 תת-קטגוריות"
+    },
+    {
+        "name": "נימוסים",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 תת-קטגוריות"
+    },
+    {
+        "name": "אסיפה",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "אוכל ושתייה",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 תת-קטגוריות"
+    },
+    {
+        "name": "בעלי חיים",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "גשם/טבע",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "מחלה",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 תת-קטגוריות"
+    },
+    {
+        "name": "ג'ין/מחלות",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 תת-קטגוריות"
+    },
+    {
+        "name": "תפילה מהקוראן",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 תת-קטגוריות"
+    },
+    {
+        "name": "שם אללה הגדול ביותר",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "תפילת הנביא",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "תפילה מהחדית'",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "תפילת הסחאבה",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "תפילה מסנונית",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "תפילות אחרות",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "מתי לומר מה",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "עיד",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 תת-קטגוריה"
+    },
+    {
+        "name": "40 תפילות רבאנה",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 תת-קטגוריה"
+    }
+]

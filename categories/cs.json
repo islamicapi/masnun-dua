@@ -1,0 +1,266 @@
+[
+    {
+        "name": "Význam dua",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 Podkategorie"
+    },
+    {
+        "name": "Výjimečnost dua",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Čas dua",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Přijetí dua",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Ráno a večer",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 Podkategorie"
+    },
+    {
+        "name": "Spánek",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 Podkategorie"
+    },
+    {
+        "name": "Oblečení",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Domov",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 Podkategorie"
+    },
+    {
+        "name": "Toaleta",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Adhán a Iqáma",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 Podkategorie"
+    },
+    {
+        "name": "Abdest a koupel",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 Podkategorie"
+    },
+    {
+        "name": "Mešita",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 Podkategorie"
+    },
+    {
+        "name": "Salát",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 Podkategorie"
+    },
+    {
+        "name": "Witr a ostatní",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 Podkategorie"
+    },
+    {
+        "name": "Hrob / Pohřeb",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 Podkategorie"
+    },
+    {
+        "name": " půst",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Cestování",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Hajj & Umrah",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Oběť",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Ochrana před zlem",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 Podkategorie"
+    },
+    {
+        "name": "Odpuštění",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 Podkategorie"
+    },
+    {
+        "name": "Manželství",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 Podkategorie"
+    },
+    {
+        "name": "Rodina",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Dluh",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Úzkost",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Nebezpečí",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 Podkategorie"
+    },
+    {
+        "name": "Odsouzení/Chvála",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 Podkategorie"
+    },
+    {
+        "name": "Mravy",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 Podkategorie"
+    },
+    {
+        "name": "Shromáždění",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Jídlo a pití",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 Podkategorie"
+    },
+    {
+        "name": "Zvířata",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Déšť/Příroda",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Nemoc",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 Podkategorie"
+    },
+    {
+        "name": "Džin/Nemoci",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 Podkategorie"
+    },
+    {
+        "name": "Koránská dua",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 Podkategorie"
+    },
+    {
+        "name": "Největší jméno Alláha",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Prorokova dua",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Dua z hadísů",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Dua Sahábů",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Masnunská dua",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Ostatní dua",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Kdy co říct",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "Eid",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 Podkategorie"
+    },
+    {
+        "name": "40 Rabbana dua",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 Podkategorie"
+    }
+]

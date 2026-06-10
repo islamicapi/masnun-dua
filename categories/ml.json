@@ -1,0 +1,266 @@
+[
+    {
+        "name": "ദുആയുടെ പ്രാധാന്യം",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "ദുആയുടെ ശ്രേഷ്ഠത",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "ദുആയുടെ സമയം",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "ദുആ സ്വീകരണം",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "രാവിലെയും വൈകുന്നേരവും",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "ഉറക്കം",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "വസ്ത്രങ്ങൾ",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "വീട്",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "ശുചിമുറി",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "ബാങ്കും ഇഖാമത്തും",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "വുദൂഉം കുളിയും",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "മസ്ജിദ്",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "നിസ്കാരം",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "വിത്റും മറ്റുള്ളവയും",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "ഖബർ / മയ്യിത്ത് നിസ്കാരം",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "നോമ്പ്",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "യാത്ര",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "ഹജ്ജും ഉംറയും",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "ഉദുഹിയ്യത്ത്",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "തിന്മകളിൽ നിന്നുള്ള സംരക്ഷണം",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "പാപമോചനം",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "വിവാഹം",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "കുടുംബം",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "കടബാധ്യത",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "ആശങ്ക",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "അപകടം",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "അധിക്ഷേപം/പ്രശംസ",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "മര്യാദകൾ",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "മജ്‌ലിസ്",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "ഭക്ഷണപാനീയങ്ങൾ",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "മൃഗങ്ങൾ",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "മഴ/പ്രകൃതി",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "രോഗം",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "ജിന്ന്/രോഗങ്ങൾ",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "ഖുർആനിക ദുആകൾ",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 ഉപവിഭാഗങ്ങൾ"
+    },
+    {
+        "name": "അല്ലാഹുവിന്റെ മഹത്തായ നാമം",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "പ്രവാചകന്റെ ദുആ",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "ഹദീസിലെ ദുആകൾ",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "സഹാബത്തിന്റെ ദുആകൾ",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "മസ്നൂൻ ദുആകൾ",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "മറ്റു ദുആകൾ",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "എപ്പോൾ എന്ത് പറയണം",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "പെരുന്നാൾ",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    },
+    {
+        "name": "40 റബ്ബനാ ദുആകൾ",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 ഉപവിഭാഗം"
+    }
+]

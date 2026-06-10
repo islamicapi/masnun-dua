@@ -1,0 +1,15 @@
+# Ignore everything
+*
+
+# Un-ignore the folders and file we want to track
+!audio/
+!audio/**
+!categories/
+!categories/**
+!sub-categories/
+!sub-categories/**
+!translation/
+!translation/**
+!languages.json
+!README.md
+!.gitignore

@@ -1,0 +1,266 @@
+[
+    {
+        "name": "દુઆનું મહત્વ",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "દુઆની શ્રેષ્ઠતા",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "દુઆનો સમય",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "દુઆની સ્વીકૃતિ",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "સવાર અને સાંજ",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "ઊંઘ",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "કપડાં",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "ઘર",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "શૌચાલય",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "અઝાન અને ઇકામહ",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "વુઝુ અને સ્નાન",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "મસ્જિદ",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "સલાહ",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "વિત્ર અને અન્ય",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "કબર / જનાઝા",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "રોજા",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "મુસાફરી",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "હજ અને ઉમરાહ",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "કુર્બાની",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "બુરાઈથી રક્ષણ",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "ક્ષમા",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "લગ્ન",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "પરિવાર",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "દેવું",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "ચિંતા",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "જોખમ",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "નિંદા/પ્રશંસા",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "શિષ્ટાચાર",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "મજલિસ",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "ખોરાક અને પીણું",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "પ્રાણીઓ",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "વરસાદ/કુદરત",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "બીમારી",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "જીન/રોગો",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "કુરઆની દુઆ",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 પેટાકેટેગરીઓ"
+    },
+    {
+        "name": "અલ્લાહનું સૌથી મોટું નામ",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "નબીની દુઆ",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "હદીસની દુઆ",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "સહાબાની દુઆ",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "મસનૂન દુઆ",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "અન્ય દુઆઓ",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "ક્યારે શું કહેવું",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "ઈદ",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 પેટાકેટેગરી"
+    },
+    {
+        "name": "40 રબ્બાના દુઆ",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 પેટાકેટેગરી"
+    }
+]

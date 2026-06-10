@@ -1,0 +1,266 @@
+[
+    {
+        "name": "ދުޢާގެ މުހިންމުކަން",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ދުޢާގެ މާތްކަން",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ދުޢާ ކުރަންވީ ވަގުތު",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ދުޢާ އިޖާބަވުން",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ހެނދުނާއި ހަވީރު",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ނިދުން",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ހެދުން",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ގެ",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ކާކާގެ",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ބަންގިއާއި ގަމަތް",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ވުޟޫއާއި ފެންވަރުން",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "މިސްކިތް",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ނަމާދު",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ވިތުރާއި އެހެނިހެން",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ކަށްވަޅު / ކަށުނަމާދު",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ރޯދަ",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ދަތުރުފަތުރު",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ޙައްޖާއި ޢުމްރާ",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ޤުރުބާނީ",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ނުބައިކަމުން ރައްކާތެރިވުން",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ފާފަފުއްސެވުން",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ކައިވެނި",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ޢާއިލާ",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ދަރަނި",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ހާސްކަން",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ނުރައްކާ",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "މަލާމާތް/ތައުރީފު",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "އަދަބު އަޚްލާޤު",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "މަޖިލިސް",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ކާބޯތަކެތި",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ޖަނަވާރު",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ވާރޭ/ޤުދުރަތް",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ބަލިމަޑުކަން",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ޖިންނި/ބަލިތައް",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ޤުރުއާނުގެ ދުޢާތައް",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 ސަބްކެޓަގަރީތައް"
+    },
+    {
+        "name": "ﷲ ގެ އެންމެ މަތިވެރި އިސްމުފުޅު",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ކައު ރަސޫލާގެ ދުޢާތައް",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ޙަދީޘްގެ ދުޢާތައް",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ޞަޙާބީންގެ ދުޢާތައް",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "މަސްނޫން ދުޢާތައް",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "އެހެނިހެން ދުޢާތައް",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ކޮން އިރަކު ކޮން އެއްޗެއް ކިޔަންވީ",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "ޢީދު",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    },
+    {
+        "name": "40 ރައްބަނާ ދުޢާ",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 ސަބްކެޓަގަރީ"
+    }
+]

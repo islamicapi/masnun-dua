@@ -1,0 +1,266 @@
+[
+    {
+        "name": "祈祷的重要性",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 个子类别"
+    },
+    {
+        "name": "祈祷的卓越性",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "祈祷的时间",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "祈祷的接纳",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "早晨与傍晚",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 个子类别"
+    },
+    {
+        "name": "睡眠",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 个子类别"
+    },
+    {
+        "name": "衣物",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "家庭",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 个子类别"
+    },
+    {
+        "name": "洗手间",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "宣礼与成礼",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 个子类别"
+    },
+    {
+        "name": "小净与大净",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 个子类别"
+    },
+    {
+        "name": "清真寺",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 个子类别"
+    },
+    {
+        "name": "礼拜 (萨拉赫)",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 个子类别"
+    },
+    {
+        "name": "威特尔及其他",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 个子类别"
+    },
+    {
+        "name": "坟墓 / 葬礼",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 个子类别"
+    },
+    {
+        "name": "斋戒",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "旅行",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "朝觐与副朝",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "献祭 (古尔邦)",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "抵御邪恶",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 个子类别"
+    },
+    {
+        "name": "宽恕 (求饶)",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 个子类别"
+    },
+    {
+        "name": "婚姻",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 个子类别"
+    },
+    {
+        "name": "家族",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "债务",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "焦虑",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "危险",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 个子类别"
+    },
+    {
+        "name": "谴责 / 赞美",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 个子类别"
+    },
+    {
+        "name": "礼仪",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 个子类别"
+    },
+    {
+        "name": "集会",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "饮食",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 个子类别"
+    },
+    {
+        "name": "动物",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "雨 / 自然",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "疾病",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 个子类别"
+    },
+    {
+        "name": "精灵 / 病症",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 个子类别"
+    },
+    {
+        "name": "古兰经祈祷",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 个子类别"
+    },
+    {
+        "name": "安拉最伟大的名字",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "先知的祈祷",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "圣训中的祈祷",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "圣门弟子的祈祷",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "圣行祈祷 (马斯努恩)",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "其他祈祷",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "何时该说什么",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "开斋节 / 宰牲节",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 个子类别"
+    },
+    {
+        "name": "40 个 Rabbana 祈祷",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 个子类别"
+    }
+]

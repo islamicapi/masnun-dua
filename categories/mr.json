@@ -1,0 +1,266 @@
+[
+    {
+        "name": "दुआचे महत्त्व",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 उपवर्ग"
+    },
+    {
+        "name": "दुआची श्रेष्ठता",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "दुआची वेळ",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "दुआची स्वीकृती",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "सकाळ आणि संध्याकाळ",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 उपवर्ग"
+    },
+    {
+        "name": "झोप",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 उपवर्ग"
+    },
+    {
+        "name": "कपडे",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "घर",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 उपवर्ग"
+    },
+    {
+        "name": "शौचालय",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "अजान आणि इकामत",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 उपवर्ग"
+    },
+    {
+        "name": "वुझू आणि स्नान",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 उपवर्ग"
+    },
+    {
+        "name": "मशीद",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 उपवर्ग"
+    },
+    {
+        "name": "नमाज",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 उपवर्ग"
+    },
+    {
+        "name": "वित्र आणि इतर",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 उपवर्ग"
+    },
+    {
+        "name": "कबर / जनाझा",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 उपवर्ग"
+    },
+    {
+        "name": "रोजा",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "प्रवास",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "हज आणि उमराह",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "कुर्बानी",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "वाईटापासून संरक्षण",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 उपवर्ग"
+    },
+    {
+        "name": "क्षमा",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 उपवर्ग"
+    },
+    {
+        "name": "विवाह",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 उपवर्ग"
+    },
+    {
+        "name": "कुटुंब",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "कर्ज",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "चिंता",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "धोका",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 उपवर्ग"
+    },
+    {
+        "name": "निंदा/प्रशंसा",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 उपवर्ग"
+    },
+    {
+        "name": "शिष्टाचार",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 उपवर्ग"
+    },
+    {
+        "name": "मजलीस",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "अन्न आणि पेय",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 उपवर्ग"
+    },
+    {
+        "name": "प्राણી",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "पाऊस/निसर्ग",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "आजारपण",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 उपवर्ग"
+    },
+    {
+        "name": "जीन/रोग",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 उपवर्ग"
+    },
+    {
+        "name": "कुराणातील दुआ",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 उपवर्ग"
+    },
+    {
+        "name": "अल्लाचे सर्वात मोठे नाव",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "पैगंबराची दुआ",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "हदीसमधील दुआ",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "सहाबांची दुआ",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "मसनून दुआ",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "इतर दुआ",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "कधी काय म्हणावे",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "ईद",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 उपवर्ग"
+    },
+    {
+        "name": "40 रब्बाना दुआ",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 उपवर्ग"
+    }
+]

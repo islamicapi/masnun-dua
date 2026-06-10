@@ -1,0 +1,266 @@
+[
+    {
+        "name": "ဒိုင်အာ၏ အရေးပါမှု",
+        "url": "duas-importance",
+        "icon": "dua_s_importance.svg",
+        "meta": "7 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ဒိုင်အာ၏ မြင့်မြတ်ခြင်း",
+        "url": "duas-excellence",
+        "icon": "dua_s_excellence.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ဒိုင်အာပြုသောအချိန်",
+        "url": "time-of-dua",
+        "icon": "time_of_dua.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ဒိုင်အာ လက်ခံခြင်း",
+        "url": "dua-acceptance",
+        "icon": "dua_acceptance.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "နံနက် နှင့် ညနေ",
+        "url": "morning-and-evening",
+        "icon": "morning_evening.svg",
+        "meta": "3 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "အိပ်ချိန်",
+        "url": "sleep",
+        "icon": "sleep.svg",
+        "meta": "2 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "အဝတ်အစားများ",
+        "url": "cloths",
+        "icon": "cloths.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "အိမ်",
+        "url": "home",
+        "icon": "home.svg",
+        "meta": "2 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "အိမ်သာ",
+        "url": "toilet",
+        "icon": "toilet.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "အဇာန် နှင့် အိကာမာ",
+        "url": "adhaan-and-iqamah",
+        "icon": "adhaan_iqamah.svg",
+        "meta": "4 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ဝုဒူ နှင့် ချိုးခြင်း",
+        "url": "ablution-and-bath",
+        "icon": "ablution_bath.svg",
+        "meta": "2 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "မဆ်ဂျစ်",
+        "url": "mosque",
+        "icon": "mosque.svg",
+        "meta": "5 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "နမာဇ်",
+        "url": "salah",
+        "icon": "salah.svg",
+        "meta": "17 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ဝိတ်ရ် နှင့် အခြားများ",
+        "url": "witr-and-other",
+        "icon": "witr_other.svg",
+        "meta": "6 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "သင်္ချိုင်း / ဂူသင်္ဂြိုဟ်မှု",
+        "url": "grave-funeral",
+        "icon": "grave_funeral.svg",
+        "meta": "5 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ရောဇာ",
+        "url": "fasting",
+        "icon": "fasting.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ခရီးသွားခြင်း",
+        "url": "travel",
+        "icon": "travel.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ဟဂ်ဂ်ျ် နှင့် ဥမရာ",
+        "url": "hajj-and-umrah",
+        "icon": "hajj_umrah.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ကုရ်ဗာနီ",
+        "url": "sacrifice",
+        "icon": "sacrifice.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ဆိုးညစ်သောအရာများမှ ကာကွယ်ခြင်း",
+        "url": "evil-protection",
+        "icon": "evil_protection.svg",
+        "meta": "6 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ခွင့်လွှတ်မှု",
+        "url": "forgiveness",
+        "icon": "forgiveness.svg",
+        "meta": "4 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "လက်ထပ်ထိမ်းမြားခြင်း",
+        "url": "marriage",
+        "icon": "marriage.svg",
+        "meta": "3 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "မိသားစု",
+        "url": "family",
+        "icon": "family.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "အကြွေး",
+        "url": "debt",
+        "icon": "debt.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "စိုးရိမ်ပူပန်မှု",
+        "url": "anxiety",
+        "icon": "anxiety.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "အန္တရာယ်",
+        "url": "danger",
+        "icon": "danger.svg",
+        "meta": "4 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ကဲ့ရဲ့ခြင်း/ချီးမွမ်းခြင်း",
+        "url": "condemnationpraise",
+        "icon": "condemnation_praise.svg",
+        "meta": "2 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ကျင့်ဝတ်",
+        "url": "manners",
+        "icon": "manners.svg",
+        "meta": "7 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "စုဝေးမှု",
+        "url": "gathering",
+        "icon": "gathering.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "အစားအသောက်",
+        "url": "food",
+        "icon": "food.svg",
+        "meta": "6 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "တိရိစ္ဆာန်များ",
+        "url": "animals",
+        "icon": "animals.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "မိုးရွာ/သဘာဝ",
+        "url": "rainnature",
+        "icon": "rain_nature.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "နာမကျန်းမှု",
+        "url": "sickness",
+        "icon": "sickness.svg",
+        "meta": "3 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ဂျင်းများ/ရောဂါများ",
+        "url": "jinndiseases",
+        "icon": "jinn_diseases.svg",
+        "meta": "2 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ကုရ်အာန် ဒိုင်အာ",
+        "url": "quranic-dua",
+        "icon": "quranic_dua.svg",
+        "meta": "4 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "အလ္လာဟ်၏ မြင့်မြတ်ဆုံး နာမ်တော်",
+        "url": "greatest-name-of-allah",
+        "icon": "greatest_name_of_allah.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "နဗီတော်၏ ဒိုင်အာ",
+        "url": "prophets-dua",
+        "icon": "prophet_s_dua.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ဟဒီးဆ်ထဲမှ ဒိုင်အာများ",
+        "url": "duas-of-hadith",
+        "icon": "duas_of_hadith.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "သာဟာဘာများ၏ ဒိုင်အာ",
+        "url": "duas-of-sahaba",
+        "icon": "duas_of_sahaba.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "မဆ်နူး ဒိုင်အာများ",
+        "url": "masnun-duas",
+        "icon": "masnun_duas.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "အခြား ဒိုင်အာများ",
+        "url": "other-duas",
+        "icon": "other_duas.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "ဘာပြောရမည်ကို သိပါ",
+        "url": "when-to-say-what",
+        "icon": "when_to_say_what.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "အိဒ်",
+        "url": "eid",
+        "icon": "eid.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    },
+    {
+        "name": "၄၀ ရဗ္ဗာနာ ဒိုင်အာများ",
+        "url": "40-rabbana-duas",
+        "icon": "40_rabbana_duas.svg",
+        "meta": "1 အမျိုးအစားခွဲ"
+    }
+]
