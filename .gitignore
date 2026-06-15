@@ -4,6 +4,8 @@
 # Un-ignore the folders and file we want to track
 !audio/
 !audio/**
+!icons/
+!icons/**
 !categories/
 !categories/**
 !sub-categories/
