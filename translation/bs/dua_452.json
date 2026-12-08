@@ -10,40 +10,40 @@
   "reference": "Sahih. Edebul-Mufred: 589",
   "hadith": {
     "title": "Hadis",
-    "arabic": "\"حَدَّثَنَا مُحَمَّدُ بْنُ سَلاَمٍ، قَالَ‏:‏ أَخْبَرَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ‏:‏ احْتَجَّتِ النَّارُ وَالْجَنَّةُ، فَقَالَتِ النَّارُ‏:‏ يَدْخُلُنِي الْمُتَكَبِّرُونَ وَالْمُتَجَبِّرُونَ‏.‏ وَقَالَتِ الْجَنَّةُ‏:‏ لاَ يَدْخُلُنِي إِلاَّ الضُّعَفَاءُ الْمَسَاكِينُ‏.‏ فَقَالَ لِلنَّارِ‏:‏ أَنْتِ عَذَابِي، أَنْتَقِمُ بِكِ مِمَّنْ شِئْتُ، وَقَالَ لِلْجَنَّةِ‏:‏ أَنْتِ رَحْمَتِي أَرْحَمُ بِكِ مَنْ شِئْتُ‏.‏",
-    "translation": "Edebu-l-mufred (589) - Skromnost pred pohvalom."
+    "arabic": "حَدَّثَنَا مَخْلَدُ بْنُ مَالِكٍ، قَالَ: حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ، قَالَ: أَخْبَرَنَا مُبَارَكُ بْنُ فَضَالَةَ، عَنْ بَكْرِ بْنِ عَبْدِ اللهِ الْمُزَنِيِّ، عَنْ عَدِيِّ بْنِ أَرْطَأَةَ قَالَ: كَانَ الرَّجُلُ مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم إِذَا زُكِّيَ قَالَ: اللَّهُمَّ لاَ تُؤَاخِذْنِي بِمَا يَقُولُونَ، وَاغْفِرْ لِي مَا لا يَعْلَمُونَ.",
+    "translation": "Adijj ibn Artaa kaže: \"Kada bi neko od ashaba Poslanika ﷺ bio pohvaljen, govorio bi: 'O Allahu, ne pozivaj me na odgovornost za ono što govore i oprosti mi ono što ne znaju.'\" [El-Edebul-mufred: 761]"
   },
   "benefits": {
-    "title": "Koristi",
-    "description": "Zaštita od oholosti i samoobmane.",
+    "title": "Koristi dove kada vas neko pohvali",
+    "description": "Jedan od ashaba Poslanika ﷺ učio je ovu dovu kad god bi ga neko pohvalio (El-Edebul-mufred 589). Ona čuva srce od oholosti kad vas ljudi hvale: tražite od Allaha da vas ne pozove na odgovornost za ono što govore, da oprosti ono što ne znaju i da vas učini boljim nego što misle.",
     "points": [
-      "Poniznost.",
-      "Oprost skrivenih grijeha.",
-      "Boljitak.",
-      "Zaštita od kibura.",
-      "Realnost."
+      "Čuva srce od oholosti i divljenja samom sebi kada ste hvaljeni.",
+      "Podsjeća vas da Allah zna vaše mahane koje ljudi ne vide.",
+      "Traži od Allaha da oprosti grijehe za koje ne znaju oni koji vas hvale.",
+      "Traži od Allaha da vas učini boljim nego što ljudi o vama misle.",
+      "Slijedi praksu ashaba, koji su na pohvalu odgovarali poniznošću."
     ]
   },
   "when_to_recite": {
-    "title": "Kada",
-    "description": "Kada vas neko hvali u lice ili čujete pohvalu.",
+    "title": "Kada učiti dovu kada vas neko pohvali",
+    "description": "Učite ovu dovu kad god vas neko pohvali, u lice ili pred drugima.",
     "points": [
-      "Pri pohvali.",
-      "Kad vam laskaju.",
-      "Kad ste ponosni.",
-      "U sebi.",
-      "Odmah."
+      "Kada neko hvali vaš ahlak, znanje ili ibadet.",
+      "Kada ljudi lijepo govore o vama u društvu.",
+      "Kada dobijete pohvalu za nešto što ste učinili.",
+      "Kada ste hvaljeni u pisanom obliku ili u porukama.",
+      "Kad god osjetite zadovoljstvo samim sobom zbog ljudskih pohvala."
     ]
   },
   "how_to_perform": {
-    "title": "Kako",
-    "description": "Proučiti u sebi i ostati skroman.",
+    "title": "Kako učiti dovu kada vas neko pohvali",
+    "description": "Kada čujete pohvalu, okrenite srce Allahu i učite ovu dovu tiho ili naglas.",
     "steps": [
-      "Ne uzoholiti se.",
-      "Moli za oprost.",
-      "Traži da budeš bolji.",
-      "Zahvali Allahu.",
-      "Biti skroman."
+      "Kada vas neko pohvali, sjetite se da sve dobro dolazi od Allaha.",
+      "Recite: Allahumme la tu'ahizni bima jekulune, ve gfir li ma la ja'lemune, ve dž'alni hajren mimma jezunnune.",
+      "Recite je iskreno: tražite od Allaha da vas ne pozove na odgovornost za njihove riječi, da oprosti ono što ne znaju i da vas učini boljim nego što misle.",
+      "Ne dozvolite da vas pohvala učini oholim; ostanite ponizni.",
+      "Možete i zahvaliti toj osobi i učiti dovu za nju."
     ]
   },
   "faq": [],

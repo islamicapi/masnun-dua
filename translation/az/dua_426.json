@@ -1,12 +1,12 @@
 {
   "dua_id": 426,
-  "title": "Gözəl əxlaq üçün dua",
+  "title": "Başqalarını bəlaya düçar olmuş gördükdə oxunan dua",
   "category_tags": [],
   "introduction": "Peyğəmbər (s.ə.s) güzgüyə baxarkən və ya dua edərkən belə deyərdi:",
   "arabic": "اَلْحَمْدُ لِلَّهِ الَّذِي عَافَانِي مِمَّا ابْتَلَاكَ بِهِ، وَفَضَّلَنِي عَلَى كَثِيرٍ مِمَّنْ خَلَقَ تَفْضِيلًا",
   "audio": "/audio/dua/426.mp3",
-  "transliteration": "",
-  "translation": "Allahım! Yaradılışımı gözəl etdiyin kimi, əxlaqımı da gözəl et.",
+  "transliteration": "Əlhəmdu lillahil-ləzi afani mimməb-təlakə bihi və fəzzələni əla kəsirin mimmən xələqə təfzilə",
+  "translation": "Səni düçar etdiyi bəladan məni salamat saxlayan və məni yaratdıqlarının çoxundan üstün edən Allaha həmd olsun!",
   "reference": "Səhih. Tirmizi: 3432",
   "hadith": {
     "title": "",
@@ -14,14 +14,14 @@
     "translation": ""
   },
   "benefits": {
-    "title": "Gözəl əxlaq duasının faydaları",
-    "description": "Bu dua insanın zahiri gözəlliyinə şükür etməklə yanaşı, daxili aləminin və xasiyyətinin də gözəl olması üçün edilir.",
+    "title": "Başqalarını bəlaya düçar olmuş gördükdə oxunan duanın faydaları",
+    "description": "Peyğəmbər ﷺ bəlaya düçar olmuş kimsəni görüb bu duanı deyənə o bəlanın üz verməyəcəyini söylədi (Tirmizi 3432). Allahın verdiyi afiyətə görə Ona həmd etməkdir.",
     "points": [
-      "Pis xasiyyətlərdən qoruyur.",
-      "İnsanlarla gözəl rəftarı təşviq edir.",
-      "Zahir və batin gözəlliyini birləşdirir.",
-      "Təvazökarlığı artırır.",
-      "Şükür hissini gücləndirir."
+      "Peyğəmbər ﷺ bunu deyənə o bəlanın üz verməyəcəyini söylədi (Tirmizi 3432).",
+      "Başqalarının imtahana çəkildiyini görəndə afiyətə görə Allaha şükür etməyi öyrədir.",
+      "Sağlamlığın və təhlükəsizliyin Allahdan nemət olduğunu, insanın öz əməli olmadığını müsəlmana xatırladır.",
+      "Qürurla və ya bəlaya düçar olanı kiçiksəməklə deyil, şükürlə deyilir.",
+      "Qısadır və bəlanı gördüyünüz anda səssizcə deyilə bilər."
     ]
   },
   "when_to_recite": {

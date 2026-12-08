@@ -14,36 +14,36 @@
     "translation": ""
   },
   "benefits": {
-    "title": "Amfanin Neman Sa'a daga Allah",
-    "description": "Wannan addu'a tana cire imanin camfi (shu'umci) daga zuciya. Tana tabbatar da cewa alheri da sharri suna hannun Allah kaɗai.",
+    "title": "Amfanin Addu'ar Neman Sa'a da Tawakkali",
+    "description": "A cikin wannan addu'a Musulmi yana bayyana cewa babu wani camfi sai ƙaddarar Allah, babu alheri sai alherinSa, kuma babu abin bauta da gaskiya sai Shi (Musnad Ahmad 7045, Silsila Sahiha 1065). Tana juyar da zuciya daga camfi zuwa dogaro ga Allah.",
     "points": [
-      "Tana magance camfi da tsoron abubuwa masu 'jefa sa'a'.",
-      "Tana tabbatar da tawakkali ga Allah.",
-      "Tana kawo natsuwa cewa komai yana ƙarƙashin ikon Allah.",
-      "Tana ƙarfafa Imanin cewa Allah Shi ne tushen alheri.",
-      "Tana kare mutum daga shirkin camfi."
+      "Tana ƙin yarda da camfi da alamomin rashin sa'a.",
+      "Tana tabbatar da cewa duk alheri daga Allah kaɗai yake.",
+      "Tana sabunta shaidar cewa babu abin bauta da gaskiya sai Allah.",
+      "Tana taimaka wa Musulmi ya ci gaba da shirye-shiryensa yana dogara ga Allah maimakon tsoron camfi.",
+      "Gajeriyar addu'a ce mai sauƙin haddacewa."
     ]
   },
   "when_to_recite": {
-    "title": "Lokacin Karanta Addu'ar",
-    "description": "Duk lokacin da wani tunani na camfi ko rashin sa'a ya zo maka.",
+    "title": "Lokacin Karanta Addu'ar Neman Sa'a da Tawakkali",
+    "description": "Wannan addu'a tana musanta cewa wani camfi yana da wani iko sai ƙaddarar Allah. Ka faɗe ta lokacin da tunanin camfi ko rashin sa'a ya zo maka.",
     "points": [
-      "Lokacin da ka ga wani abu da kake tunanin 'shu'umci' ne.",
-      "Idan ka ji tsoron wani lamari saboda camfi.",
-      "Kafin fara tafiya ko aiki.",
-      "Don kariya daga waswasin Shaiɗan.",
-      "Yayin da kake son dogara ga Allah gaba ɗaya."
+      "Lokacin da wani abu ya faru da mutane suke ɗauka a matsayin mummunar alama ko camfi.",
+      "Lokacin da tunanin camfi ya sa ka yi jinkiri game da wani shiri ko tafiya.",
+      "Lokacin da ka ji wasu suna magana game da alamomin rashin sa'a.",
+      "Lokacin da tsoron camfi yake ƙoƙarin hana ka wani abu da kake buƙatar yi.",
+      "A kowane lokaci, don sabunta imani cewa duk alheri daga Allah kaɗai yake."
     ]
   },
   "how_to_perform": {
-    "title": "Yadda ake yin Addu'ar",
-    "description": "Faɗi wannan da zuciya mai yaƙini don ƙin camfi.",
+    "title": "Yadda ake yin Addu'ar Neman Sa'a da Tawakkali",
+    "description": "Idan tunanin camfi ya zo, kada ka yi aiki da shi. Ka faɗi wannan addu'a tare da kula da ma'anarta ka ci gaba da dogaro ga Allah.",
     "steps": [
-      "Idan tunanin camfi ya zo, ka yi watsi da shi.",
-      "Ka ce 'Allahumma la tayra illa tayruka...'.",
-      "Ka yi imani cewa Allah Shi ke sarrafa komai.",
-      "Ka ci gaba da aikinka ba tare da tsoro ba.",
-      "Ka dogara ga Allah kaɗai."
+      "Ka lura da tunanin camfin kuma kada ka bari ya yanke maka abin da za ka yi.",
+      "Ka ce: Allahumma la tayra illa tayruk, wa la khayra illa khayruk, wa la ilaha ghayruk.",
+      "Ka yi tunani kan ma'anar: babu camfi sai na Allah, babu alheri sai alherinSa, kuma babu abin bauta da gaskiya sai Shi.",
+      "Ka dogara ga Allah game da sakamakon.",
+      "Ka ci gaba da abin da ka yi niyyar yi."
     ]
   },
   "faq": [],

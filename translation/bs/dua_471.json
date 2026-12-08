@@ -14,36 +14,36 @@
     "translation": "Tirmizi (2741) - Završna dova u ciklusu."
   },
   "benefits": {
-    "title": "Koristi",
-    "description": "Dova za uputu i popravljanje stanja onome ko nam je nazdravio.",
+    "title": "Koristi izgovaranja Jehdikumullahu ve juslihu balekum",
+    "description": "Ovo je sunnetski odgovor onoga ko je kihnuo nakon što mu neko kaže \"Jerhamukellah\" (Tirmizi 2741). Njime se upotpunjuje adab kihanja koji je poučavao Poslanik ﷺ, a i sam je dova za uputu i dobrobit one druge osobe.",
     "points": [
-      "Uputa.",
-      "Popravak stanja.",
-      "Uzvraćanje.",
-      "Krug dove.",
-      "Bereket."
+      "Upotpunjuje sunnet kihanja: Elhamdulillahi 'ala kulli hal, zatim Jerhamukellah, zatim Jehdikumullahu ve juslihu balekum.",
+      "To je dova da Allah uputi osobu koja je učila dovu za vas.",
+      "Traži od Allaha da ukroti stvari te osobe i uredi njeno stanje.",
+      "Na lijepu riječ odgovara se boljom dovom, čime se širi ljubav među muslimanima.",
+      "Slijeđenje Poslanikovih ﷺ uputa i u malim svakodnevnim stvarima samo je po sebi nagrada."
     ]
   },
   "when_to_recite": {
-    "title": "Kada",
-    "description": "Nakon što vam neko kaže 'Jerhamukellah'.",
+    "title": "Kada učiti Jehdikumullahu ve juslihu balekum",
+    "description": "Onaj ko je kihnuo ovo kaže nakon što mu je neko odgovorio \"Jerhamukellah\" na njegovu hvalu Allaha.",
     "points": [
-      "Nakon nazdravljanja.",
-      "Za odgovor.",
-      "Za uputu.",
-      "Za mir.",
-      "Uvijek."
+      "Nakon što kihnete i kažete \"Elhamdulillahi 'ala kulli hal\" (ili \"Elhamdulillah\").",
+      "Kada vam je neko odgovorio sa \"Jerhamukellah\" (Allah ti se smilovao).",
+      "Svakoj osobi koja vam kaže \"Jerhamukellah\".",
+      "U svakom društvu, kod kuće, na poslu ili drugdje, kad god se ova razmjena desi.",
+      "Kada učite djecu adabu kihanja."
     ]
   },
   "how_to_perform": {
-    "title": "Kako",
-    "description": "Uzvratiti lijepom dovom.",
+    "title": "Kako obaviti adab kihanja",
+    "description": "Poslanik ﷺ je poučavao u tri koraka: onaj ko kihne hvali Allaha, slušalac kaže Jerhamukellah, a onaj ko je kihnuo odgovara ovom dovom.",
     "steps": [
-      "Čuti Jerhamukellah.",
-      "Reći Jehdikumullah...",
-      "Zahvaliti.",
-      "Biti pristojan.",
-      "Završiti ciklus."
+      "Kada kihnete, recite \"Elhamdulillahi 'ala kulli hal\" (Hvala Allahu u svakom stanju).",
+      "Osoba koja to čuje kaže \"Jerhamukellah\" (Allah ti se smilovao).",
+      "Vi odgovorite: \"Jehdikumullahu ve juslihu balekum\" (Allah vas uputio i uredio vaša stanja).",
+      "Recite to jasno kako bi druga osoba čula vašu dovu za nju.",
+      "Učite svoju porodicu ovom sunnetu da on postane navika."
     ]
   },
   "faq": [],

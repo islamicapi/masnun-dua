@@ -1,12 +1,12 @@
 {
   "dua_id": 434,
-  "title": "Allahın rızasına sığınma duası",
+  "title": "Bəladan qorunma duası",
   "category_tags": [],
   "introduction": "",
   "arabic": "اَلْحَمْدُ لِلَّهِ الَّذِي عَافَانِيْ مِمَّا ابْتَلَاكَ بِهِ وَفَضَّلَنِيْ عَلَى كَثِيْرٍ مِمَّنْ خَلَقَ تَفْضِيْلًا",
   "audio": "/audio/dua/434.mp3",
-  "transliteration": "",
-  "translation": "Allahım! Sənin qəzəbindən rizana, cəzandan əfvinə sığınıram. Səndən (gələcək bəlalardan) yenə Sənə sığınıram. Səni layiqincə tərif edə bilmərəm. Sən Özünü tərif etdiyin kimisən.",
+  "transliteration": "Əl-həmdu lil-lahil-ləzi afani mim-məb-tə-lakə bihi, və fəd-dələ-ni əla kəsi-rin mim-mən xələqə təf-dila",
+  "translation": "Səni düçar etdiyi bəladan məni salamat saxlayan və məni yaratdıqlarının çoxundan üstün edən Allaha həmd olsun!",
   "reference": "Səhih. Tirmizi: 3431, 3432",
   "hadith": {
     "title": "",
@@ -14,14 +14,14 @@
     "translation": ""
   },
   "benefits": {
-    "title": "Sığınma duasının faydaları",
-    "description": "Bu dua Allahın qəzəbindən Onun rızasına, cəzasından əfvinə sığınmaq və Onun ucalığını etiraf etmək üçün ən yüksək məqamdır.",
+    "title": "Bəladan qorunma duasının faydaları",
+    "description": "Ömər (r.a) Peyğəmbərin ﷺ bəlaya düçar olmuş kimsəni görüb bu duanı deyənin yaşadığı müddətcə o bəladan qurtulacağını söylədiyini rəvayət etmişdir (Tirmizi 3431).",
     "points": [
-      "Allahın qəzəbindən qoruyur.",
-      "Bağışlanma və əfv qazandırır.",
-      "Allahın əzəmətini və insanın acizliyini dərk etdirir.",
-      "Səcdədə Allaha ən yaxın olma anını dəyərləndirir.",
-      "Tərifin yalnız Allaha məxsus olduğunu bildirir."
+      "Peyğəmbər ﷺ bunu deyənin yaşadığı müddətcə o bəladan qurtulacağını söylədi (Tirmizi 3431).",
+      "Allahın verdiyi afiyətə görə Ona şükür edir.",
+      "Sağlamlığın və təhlükəsizliyin Allahdan nemət olduğunu müsəlmana xatırladır.",
+      "Məhəmməd əl-Baqirdən nəql olunduğu kimi, bəlaya düçar olan eşidib incimməsin deyə səssizcə deyilir.",
+      "Qısadır və bəlaya düçar olanı gördüyünüz anda deyilə bilər."
     ]
   },
   "when_to_recite": {

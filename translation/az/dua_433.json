@@ -1,12 +1,12 @@
 {
   "dua_id": 433,
-  "title": "Təhəccüd duası",
+  "title": "Müsibət zamanı oxunan dua (Məsnun dua)",
   "category_tags": [],
   "introduction": "",
   "arabic": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اَللَّهُمَّ أْجُرْنِيْ فِي مُصِيْبَتِيْ وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
   "audio": "/audio/dua/433.mp3",
-  "transliteration": "",
-  "translation": "Allahım! Sənə təslim oldum, Sənə iman gətirdim, Sənə təvəkkül etdim, Sənə (Sənin yoluna) döndüm, Sənin (düşmənlərinlə) mübarizə apardım və (hökm vermək üçün) Sənə müraciət etdim. Keçmiş və gələcək, gizli və aşkar etdiyim günahlarımı bağışla! Sən (istədiyini) önə çəkən və (istədiyini) təxirə salansan. Səndən başqa ibadətə layiq haqq məbud yoxdur.",
+  "transliteration": "İnna lillahi və inna ileyhi raci'un, Allahummə'-curni fi musibəti və əxlif li xeyrən minha",
+  "translation": "Biz Allaha məxsusuq və Ona da qayıdacağıq! Allahım! Başıma gələn bu müsibətə görə mənə savab ver və mənə bundan daha xeyirlisini bəxş et!",
   "reference": "Muslim: 918",
   "hadith": {
     "title": "",
@@ -14,14 +14,14 @@
     "translation": ""
   },
   "benefits": {
-    "title": "Gecə namazı duasının faydaları",
-    "description": "Bu dua Allaha tam təslimiyyəti, imanı, güvəni və bütün günahların bağışlanmasını istəyən möhtəşəm bir başlanğıcdır.",
+    "title": "Müsibət zamanı oxunan duanın (İnna lillahi və inna ileyhi raci'un) faydaları",
+    "description": "Peyğəmbər ﷺ müsibətə düçar olan müsəlman bu duanı desə, Allahın ona əvəzində daha yaxşısını verəcəyini söylədi (Müslim 918). Ummu Sələmə (r.a) Əbu Sələmə vəfat edəndə bunu dedi və Allah ona ər olaraq Peyğəmbəri ﷺ verdi.",
     "points": [
-      "İmanı təzələyir və gücləndirir.",
-      "Allaha təvəkkülü artırır.",
-      "Təhəccüd namazına mənəvi hazırlıq yaradır.",
-      "Bütün günahların bağışlanmasına vəsilədir.",
-      "Tövhid inancını təsdiq edir."
+      "Peyğəmbər ﷺ bunu deyənə Allahın əvəzində daha yaxşısını verəcəyini söylədi (Müslim 918).",
+      "Ummu Sələmə (r.a) Əbu Sələmə vəfat etdikdən sonra bunu dedi və Allah onun yerinə ona Peyğəmbəri ﷺ verdi.",
+      "Möminə Allaha məxsus olduğumuzu və Ona qayıdacağımızı xatırladır.",
+      "Müsibətdə Allahdan savab diləyir.",
+      "Hədisdə bildirildiyi kimi, itki anında möminə deməyi Allahın əmr etdiyi sözdür."
     ]
   },
   "when_to_recite": {

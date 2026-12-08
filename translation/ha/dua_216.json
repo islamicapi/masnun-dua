@@ -1,6 +1,6 @@
 {
   "dua_id": 216,
-  "title": "Addu'a Bayan Ruku (Addu'a Lokacin Tashi Daga Ruku)",
+  "title": "Addu'a a Sujada (Sujood)",
   "category_tags": [],
   "introduction": "Ayesha (RA) ta ce, ban sami Manzon Allah (ﷺ) a gado ba wani dare. (A cikin duhu) na neme shi. Sai hannuna ya taɓa tafin ƙafarsa. Yana cikin sujada kuma ƙafafunsa a tsaye. Yana cewa:",
   "arabic": "اَللَّهُمَّ إِنِّي أَعُوْذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوْذُ بِكَ مِنْكَ، لَا أُحْصِيْ ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ",
@@ -14,36 +14,36 @@
     "translation": "A'isha ta ruwaito: Wani dare na rasa Manzon Allah (ﷺ) daga gado, kuma lokacin da na neme shi hannuna ya taɓa tafin ƙafafunsa yayin da yake cikin halin sujada; su (ƙafafu) suna a ɗage kuma yana cewa: \"Ya Allah, ina neman tsari da yardarKa daga fushinKa, da afuwarKa daga uƙubarKa, kuma ina neman tsari da Kai daga gare Ka (fushinKa). Ba zan iya lissafin yabonKa ba. Kai kamar yadda Ka yabi KanKa ne.\" [Muslim:486, Sahih (Albani). Tirmidhi: 3566]"
   },
   "benefits": {
-    "title": "Amfanin Addu'a a Sujada",
-    "description": "Nemi zaman lafiya da fata ta hanyar faɗin wannan addu'a, domin tana kawo rahamar Allah, tana kiyaye zuciya cikin tawali'u, da taimakawa kowane Musulmi zama lafiya daga fushi da uƙuba.",
+    "title": "Amfanin Addu'a a Sujada (Allahumma Inni A'oodhu Biridhaka)",
+    "description": "Wannan addu'a ce da Annabi (ﷺ) ya yi a cikin sujada da dare, kamar yadda A'isha (RA) ta ruwaito (Muslim 486). A cikinta Musulmi yana neman tsari da yardar Allah daga fushinSa, da afuwarSa daga azabarSa, da Allah daga Allah, kuma yana furta cewa babu wanda zai iya yabon Sa yadda ya cancanta.",
     "points": [
-      "Allahumma inni a cikin sujada dua yana kawo yardar Allah da kiyaye fushinSa nesa.",
-      "Addu'a a sujada tana taimaka wa Musulmi samun kariya daga uƙubar Allah a Salah.",
-      "Yabon Allah da wannan addu'ar masnoon yana cika zuciya da Barakah da Imani.",
-      "Addu'a don kariya a sujada tana koyar da Musulmai dogaro da rahamar Allah koyaushe.",
-      "Sujada dua a namaz tana tunatar da Musulmai game da girman Allah da kiyaye Amal ƙarfi."
+      "Addu'a ce ta Sunnah: Annabi (ﷺ) ya yi ta a cikin sujada lokacin sallar dare.",
+      "Tana roƙon yardar Allah da afuwarSa, kuma tana neman tsari daga fushinSa da azabarSa.",
+      "Neman tsari da Allah daga Allah yana koyar da cewa babu mafaka daga gare Shi sai zuwa gare Shi.",
+      "Faɗin \"Ba zan iya ƙididdige yabonKa ba\" yana koyar da tawali'u a gaban girman Allah.",
+      "Sujada ita ce lokacin da bawa ya fi kusanci ga Ubangijinsa, don haka lokaci ne da ya dace da wannan addu'a."
     ]
   },
   "when_to_recite": {
     "title": "Lokacin Karanta Addu'a a Sujada",
-    "description": "Wannan addu'a tana da ƙarfi sosai don kariya, tana roƙon Allah yardarSa da gafararSa, da yabonSa a sallah, tana kawo Barakah da Imani ga namaz ɗinka da kowane sallar Musulmi.",
+    "description": "Annabi (ﷺ) ya yi wannan addu'a yana cikin sujada a sallarsa ta dare. Ana iya faɗinta a cikin sujada, musamman a sallolin nafila da na dare.",
     "points": [
-      "Yayin sajdah a sallah, karanta wannan addu'a don yardar Allah.",
-      "Lokacin da kake son gafarar Allah, yi amfani da wannan addu'a a cikin sallarka ta farilla.",
-      "Yayin tahajjud, yi wannan addu'a don neman kariya da Barakah.",
-      "A cikin kowane sujada, ce wannan addu'a don yabon Allah da tuna rahamarSa.",
-      "Yayin koyar da yara namaz, taimake su koya wannan addu'a don ƙarfin hali."
+      "A cikin sujada, bayan tasbihin sujada (Subhana Rabbiyal-A'la).",
+      "A sallar dare (tahajjud), kamar yadda Annabi (ﷺ) ya yi lokacin da A'isha (RA) ta same shi yana sujada.",
+      "A cikin sujadar sallolin nafila.",
+      "Lokacin da kake tsoron fushin Allah ko azabarSa kuma kana son komawa ga afuwarSa.",
+      "A matsayin addu'a ta kanka a wajen sallah ma, domin kalmominta addu'a ce gamammiya."
     ]
   },
   "how_to_perform": {
     "title": "Yadda ake yin Addu'a a Sujada",
-    "description": "Wannan addu'a a sujada hanya ce mai ƙarfi ta roƙon Allah kariya da rahama yayin da kake ƙasa. Tana cika sallarka da Barakah da taimaka maka tuna girman Allah da gafararSa a kowane addu'a.",
+    "description": "Ka sauka zuwa sujada a natse, ka faɗi tasbihin sujada, sannan ka yi wannan addu'a cikin tawali'u da kula da ma'anarta.",
     "steps": [
-      "Je zuwa sujada kuma cikin nutsuwa ce wannan addu'a tare da cikakken fata ga Allah.",
-      "Roƙi yardar Allah da gafararSa yayin karanta wannan sujada dua a cikin namaz ɗinka.",
-      "Bari zuciyarka ta ji ma'anar yayin da kake neman tsari daga fushin Allah da uƙubarSa.",
-      "Lokacin yin sallah a jama'a, bi limami da a hankali ce wannan addu'a mai yabon Allah.",
-      "Yi ƙoƙarin amfani da wannan addu'ar masnoon a kowane sallah don cika addu'arka da ƙarin Barakah da Imani."
+      "Ka shiga sujada a natse, goshi da hanci, tafukan hannu biyu, gwiwoyi biyu da yatsun ƙafafu biyu a ƙasa.",
+      "Ka ce \"Subhana Rabbiyal-A'la\" (Tsarki ya tabbata ga Ubangijina Mafi Ɗaukaka).",
+      "Sannan ka ce: Allahumma inni a'udhu biridaka min sakhatik, wa bimu'afatika min 'uqubatik, wa a'udhu bika minka, la uhsi thana'an 'alayk, anta kama athnayta 'ala nafsik.",
+      "Ka yi tunani kan ma'anar: kana roƙon yardar Allah da afuwarSa kuma kana furta cewa ba za ka iya yabon Sa yadda ya kamata ba.",
+      "Ka tashi daga sujada a natse ka cika sallarka."
     ]
   },
   "faq": [],

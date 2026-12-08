@@ -5,7 +5,7 @@
   "introduction": "",
   "arabic": "لَا إِلَهَ إِلَّا اللَّهُ الْحَلِيمُ الْكَرِيمُ، لَا إِلَهَ إِلَّا اللَّهُ الْعَلِيُّ الْعَظِيمُ، سُبْحَانَ اللَّهِ رَبِّ السَّمَوَاتِ السَّبْعِ وَرَبِّ الْعَرْشِ الْعَظِيمِ، اَلْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِيْنَ",
   "audio": "/audio/dua/381.mp3",
-  "transliteration": "",
+  "transliteration": "Lá ilaha illalláhul halimul karim, lá iláha illalláhul 'alijjul 'azim, subhánalláhi rabbis samawátis sab'i wa rabbil 'aršil 'azim, alhamdu lilláhi rabbil 'álamin",
   "translation": "Není pravého Boha kromě Alláha, Nejtrpělivějšího, Nejčestnějšího. Není pravého Boha kromě Alláha, Nejvznešenějšího, Nejvyššího. Prohlašuji svatost Pána sedmi nebes a Pána slavného trůnu. Všechna chvála patří Alláhu, Pánu světů.",
   "reference": "Sahíh isnád (Ahmad Šákir). Musnad Ahmad 2/39",
   "hadith": {
@@ -25,25 +25,25 @@
     ]
   },
   "when_to_recite": {
-    "title": "Kdy recitovat Salatul Hajat Dua",
-    "description": "Salatul hajat dua je silná masnoon dua pro odpuštění a pomoc, chválící Alláha Jeho jmény al Halim a al Karim, přinášející Barakah a naději, když potřebujete Alláhovu milost a chcete, aby váš Amal byl přijat.",
+    "title": "Kdy recitovat Dua pro odpuštění (La Ilaha Illallahul Halimul Karim)",
+    "description": "'Ali (RA) tato slova vyprávěl jako věty, které přinášejí odpuštění, když se řeknou (Musnad Ahmad). Vyprávění neurčuje zvláštní čas, takže je lze říkat kdykoli hledáte Alláhovo odpuštění.",
     "points": [
-      "Po modlitbě hajat namaz recitujte salatul hajat dua k hledání Alláhovy pomoci a Barakah.",
-      "Když čelíte velkým problémům, použijte tuto dua pro tíseň a odpuštění v islámu.",
-      "Před žádostí o zvláštní potřebu chvalte Alláha touto mocnou dua pro hajat.",
-      "V dobách smutku si vzpomeňte na Alláha s touto dua pro odpuštění a naději na úlevu.",
-      "Při činění zikr opakujte tuto modlitbu pro pomoc a chvála budiž Alláhu za Jeho milost."
+      "Když chcete požádat Alláha o odpuštění svých hříchů.",
+      "Jako součást denního zikru, ráno nebo večer.",
+      "Po dokončení modlitby, mezi vzývacími slovy.",
+      "Když cítíte lítost nad hříchem a chcete se vrátit k Alláhovi.",
+      "V jakémkoli klidném okamžiku, neboť vyprávění to neomezuje na určitý čas."
     ]
   },
   "how_to_perform": {
     "title": "Jak provádět Dua pro odpuštění (La Ilaha Illallahul Halimul Karim)",
-    "description": "Tato dua pro odpuštění je mocný způsob, jak žádat Alláha o milost a pomoc, zejména v dobách tísně nebo když potřebujete odpuštění. Často se recituje v salatul hajat dua a přináší Barakah a mír do srdce každého muslima.",
+    "description": "Toto je zikr tawhidu, oslavování a chvály, jak ho vyprávěl 'Ali (RA). Říkejte věty v pořadí s pozorností k jejich významu a nadějí v Alláhovo odpuštění.",
     "steps": [
-      "Začněte provedením čerstvého wudu a sedněte na čistém místě před vaší hajat namaz.",
-      "Po dokončení vaší salatul hajat namaz zvedněte ruce a recitujte tuto dua pro odpuštění.",
-      "Když se cítíte těžce s problémy, řekněte tuto dua pro tíseň a důvěřujte v al halim a al karim.",
-      "Do vašeho denního zikr allah přidejte tuto mocnou dua k chvále Alláha a hledání pomoci.",
-      "V časech smutku nebo potřeby opakujte tuto muslimskou modlitbu a pamatujte, že Alláh je největší."
+      "Začněte upřímným úmyslem hledat Alláhovo odpuštění.",
+      "Řekněte: La ilaha illallahul-Halimul-Karim, la ilaha illallahul-'Aliyyul-'Azim.",
+      "Poté řekněte: Subhanallahi Rabbis-samawatis-sab'i wa Rabbil-'Arshil-'Azim.",
+      "Zakončete: Alhamdu lillahi Rabbil-'alamin.",
+      "Přemýšlejte o významu: uctíván je pouze Alláh, Nejtrpělivější, Nejštědřejší, Nejvyšší, Pán nebes a Trůnu."
     ]
   },
   "faq": [],

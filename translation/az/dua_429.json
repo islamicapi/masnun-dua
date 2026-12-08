@@ -1,12 +1,12 @@
 {
   "dua_id": 429,
-  "title": "Rəcəb və Şaban ayı duası",
+  "title": "Çətinlik zamanı dua (Məsnun dua)",
   "category_tags": [],
   "introduction": "",
   "arabic": "اَللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا",
   "audio": "/audio/dua/429.mp3",
-  "transliteration": "",
-  "translation": "Allahım! Rəcəb və Şaban ayını bizə mübarək et və bizi Ramazana çatdır.",
+  "transliteration": "Allahummə la səhla illa ma cə'əltəhu səhla, və Əntə təc'əlul-həznə iza şi'tə səhla",
+  "translation": "Allahım! Sənin asanlaşdırdığından başqa asan yoxdur. Sən istəsən, kədəri (çətinliyi) də asan edərsən.",
   "reference": "Səhih (Albani). İbn Hibban: 974",
   "hadith": {
     "title": "",
@@ -14,14 +14,14 @@
     "translation": ""
   },
   "benefits": {
-    "title": "Üç aylar duasının faydaları",
-    "description": "Bu dua mübarək ayların bərəkətindən faydalanmaq və Ramazan ayına sağ-salamat, mənəvi hazırlıqla çatmaq üçün edilir.",
+    "title": "Çətinlik zamanı duanın (Allahummə la səhla) faydaları",
+    "description": "Bu dua İbn Hibbanda rəvayət olunub (974). Bu duada müsəlman Allahın asanlaşdırdığından başqa heç nəyin asan olmadığını və Allah istəsə çətinliyi asan edə biləcəyini etiraf edir.",
     "points": [
-      "Rəcəb və Şaban ayının bərəkətini qazandırır.",
-      "Ramazana çatmaq arzusunu ifadə edir.",
-      "İbadətə həvəsi artırır.",
-      "Ömrün bərəkətli olmasını diləyir.",
-      "Möminləri Ramazana hazırlayır."
+      "Asanlığın yalnız Allahdan gəldiyini təsdiq edir.",
+      "Dolayısı ilə Allahdan indiki çətinliyi asanlaşdırmasını diləyir.",
+      "Yalnız öz səyinə deyil, Allaha təvəkkül etməyi öyrədir.",
+      "Allahın istədiyi vaxt çətinliyi asanlığa çevirə biləcəyini müsəlmana xatırladır.",
+      "Qısadır və hər çətin işin əvvəlində deyilə bilər."
     ]
   },
   "when_to_recite": {

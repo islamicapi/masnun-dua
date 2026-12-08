@@ -1,12 +1,12 @@
 {
   "dua_id": 160,
-  "title": "Məscidə girərkən dua",
+  "title": "Ayaqyoluna girməzdən əvvəl dua",
   "category_tags": [],
   "introduction": "",
   "arabic": "بِسْمِ اللَّهِ، اَللَّهُمَّ إِنِّي أَعُوْذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
   "audio": "/audio/dua/160.mp3",
   "transliteration": "Əuzu billahil-əzim, və bi-vəchihil-kərim, və sultanihil-qadim, minəş-şeytanir-rəcim. (Bismillah, vəs-salatu vəs-səlamu ala rəsulillah), Allahumməftəh li əbvabə rəhmətik",
-  "translation": "Qovulmuş şeytandan Əzəmətli Allaha, Onun Kərim Üzünə və Əzəli Sultanlığına sığınıram. (Allahın adı ilə, Allahın Rəsuluna salat və salam olsun!) Allahım! Mənim üçün rəhmət qapılarını aç!",
+  "translation": "Allahın adı ilə! Allahım! Erkək və dişi şeytanlardan (pisliklərdən və murdarlıqlardan) Sənə sığınıram.",
   "reference": "Buxari: 142",
   "hadith": {
     "title": "Dua haqqında Hədis",
@@ -14,22 +14,22 @@
     "translation": "Peyğəmbər (s.a.s) buyurdu: “Kim (məscidə girərkən əvvəlki hissəni) deyərsə, şeytan deyər: ‘O, günün qalan hissəsində məndən qorundu.’”"
   },
   "benefits": {
-    "title": "Faydaları",
-    "description": "Şeytandan qorunmaq və rəhmət qapılarının açılması.",
+    "title": "Ayaqyoluna girməzdən əvvəl duanın faydaları",
+    "description": "Ayaqyoluna girməzdən əvvəl bu duanı deməklə zərərdən və napaklıqdan qorunun; qoy Allahın adı sizi hər pislikdən qorusun, qəlbinizi isə təmiz və imanla dolu saxlasın.",
     "points": [
-      "Tam qorunma.",
-      "Rəhmət.",
-      "Məscid ədəbi."
+      "Bu duadakı \"Bismillah\" şeytanları səndən uzaq tutur.",
+      "Bu duadakı \"Allahummə inni\" gizli zərərdən və napaklıqdan qoruyur.",
+      "Ayaqyoluna girmə duası müsəlmanın hər gün bədəndə və əməldə təmiz qalmasına kömək edir."
     ]
   },
   "when_to_recite": {
-    "title": "Nə vaxt oxunmalı",
-    "description": "Məscidə girərkən.",
+    "title": "Ayaqyoluna girməzdən əvvəl dua nə vaxt oxunmalı",
+    "description": "Ayaqyoluna girməzdən əvvəl oxunan bu dua hər müsəlmana \"Bismillah\" deməyi və Allahdan zərərdən qorunmağı diləməyi xatırladır; qəlbi təmiz, ağlı isə içəridə hər addımda şeytanlardan uzaq saxlayır.",
     "points": []
   },
   "how_to_perform": {
-    "title": "Necə yerinə yetirilməli",
-    "description": "Sağ ayaqla girib oxumaq.",
+    "title": "Ayaqyoluna girməzdən əvvəl dua necə yerinə yetirilməli",
+    "description": "Ayaqyoluna girməzdən əvvəl oxunan bu dua Allahdan zərərdən qorunmağı diləməyin və əməlinizi təmiz saxlamağın sadə yoludur. Hər müsəlman Allahın köməyini və bərəkətini almaq üçün ayaqyoluna girməzdən əvvəl bu məsnun duanı deməlidir.",
     "steps": []
   },
   "faq": [],

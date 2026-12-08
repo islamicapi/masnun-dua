@@ -14,36 +14,36 @@
     "translation": ""
   },
   "benefits": {
-    "title": "Koristi",
-    "description": "Otklanja sujevjerje i jača oslonac na Allaha.",
+    "title": "Koristi dove za sreću i tevekkul",
+    "description": "U ovoj dovi musliman izjavljuje da nema zloslutnje osim Allahovog određenja, nema dobra osim Njegovog dobra i da nema boga osim Njega (Musnad Ahmed 7045, Silsile Sahiha 1065). Okreće srce od sujeverja prema povjerenju u Allaha.",
     "points": [
-      "Protiv sujevjerja.",
-      "Jačanje imana.",
-      "Tevekkul.",
-      "Poukanje u Allaha.",
-      "Mir."
+      "Odbacuje vjerovanje u loša znamenja i znakove nesreće.",
+      "Potvrđuje da svako dobro dolazi samo od Allaha.",
+      "Obnavlja svjedočenje da nema boga osim Allaha.",
+      "Pomaže muslimanu da nastavi svoje planove uzdajući se u Allaha umjesto da se boji znamenja.",
+      "To je kratka dova koju je lako naučiti napamet."
     ]
   },
   "when_to_recite": {
-    "title": "Kada",
-    "description": "Kada se bojite lošeg znaka ili \"baksuzluka\".",
+    "title": "Kada učiti dovu za sreću i tevekkul",
+    "description": "Ova dova negira da bilo koje znamenje ima moć osim Allahovog određenja. Učite je kada vam padne na pamet misao o lošem znamenju ili nesreći.",
     "points": [
-      "Pri lošem predosjećaju.",
-      "Kad vidite \"loš znak\".",
-      "U strahu.",
-      "Za sreću.",
-      "Uvijek."
+      "Kada se desi nešto što ljudi uzimaju kao lošu naznaku ili loše znamenje.",
+      "Kada vas sujeverna misao natjera da oklijevate oko plana ili putovanja.",
+      "Kada čujete druge da govore o znacima nesreće.",
+      "Kada vas strah od znamenja pokuša odvratiti od onoga što trebate učiniti.",
+      "U svako doba, da obnovite vjerovanje da je svako dobro samo od Allaha."
     ]
   },
   "how_to_perform": {
-    "title": "Kako",
-    "description": "Proučiti odmah kad se javi loša misao.",
+    "title": "Kako učiti dovu za sreću i tevekkul",
+    "description": "Kada vam dođe misao o lošem znamenju, ne postupajte po njoj. Učite ovu dovu s pažnjom prema njenom značenju i nastavite se uzdati u Allaha.",
     "steps": [
-      "Odbaciti sujevjerje.",
-      "Proučiti dovu.",
-      "Nastaviti posao.",
-      "Vjerovati Allahu.",
-      "Ne odustati."
+      "Primijetite misao o lošem znamenju i ne dozvolite joj da odlučuje o vašem postupanju.",
+      "Recite: Allahumme la tajre illa tajruk, ve la hajre illa hajruk, ve la ilahe gajruk.",
+      "Razmislite o značenju: nema znamenja osim Allahovog, nema dobra osim Njegovog dobra i nema boga osim Njega.",
+      "Povjerite se Allahu za ishod.",
+      "Nastavite s onim što ste namjeravali učiniti."
     ]
   },
   "faq": [],

@@ -25,25 +25,25 @@
     ]
   },
   "when_to_recite": {
-    "title": "Kada kalbėti Salatul Hajat Dua",
-    "description": "Šia malda aprašant pamaldumams .",
+    "title": "Kada kalbėti atleidimo dua (La Ilaha Illallahul Halimul Karim)",
+    "description": "Ali (RA) perdavė šiuos žodžius kaip sakinius, kurie, ištarti, atneša atleidimą (Musnad Ahmad). Perdavime nenurodomas ypatingas laikas, todėl juos galima tarti bet kada, kai ieškote Alacho atleidimo.",
     "points": [
-      "Po hajat namaz („deklamuokite salatul hajat dua prašyti pagalbos\").",
-      "Susiduriant („su didelėmis problemomis naudokite šią dua\").",
-      "Prieš prašant („specialaus poreikio šlovinkite Alachą\").",
-      "Liūdesio metu („prisiminkite Alachą su šia dua atleidimui ir vilčiai\").",
-      "Darant zikr („pakartokite šią maldą dėl pagalbos\")."
+      "Kai norite prašyti Alacho atleisti Jūsų nuodėmes.",
+      "Kaip savo kasdienio dhikr dalį, rytą ar vakarą.",
+      "Baigus maldą, tarp prisiminimų po jos.",
+      "Kai gailitės dėl nuodėmės ir norite sugrįžti pas Alachą.",
+      "Bet kuriuo ramiu metu, nes perdavime nėra nurodyto konkretaus laiko."
     ]
   },
   "how_to_perform": {
-    "title": "Kaip atlikti Atleidimo Dua (La Ilaha Illallahul Halimul Karim)",
-    "description": "Meldžiant su gilesniu supratimu!",
+    "title": "Kaip atlikti atleidimo dua (La Ilaha Illallahul Halimul Karim)",
+    "description": "Tai tawhid, šlovinimo ir pagyrimo dhikr, kaip jį perdavė Ali (RA). Tarkite sakinius iš eilės, atkreipdami dėmesį į jų prasmę ir tikėdamiesi Alacho atleidimo.",
     "steps": [
-      "Pradėkite atlikdami („šviežią wudu ir atsisėskite švarioje vietoje\").",
-      "Pabaigus („salatul hajat namaz pakelkite rankas ir deklamuokite\").",
-      "Jaučiantis prislėgtam („sakykite šią dua bėdoms ir pasikliaukite al halim\").",
-      "Savo kasdieniame („zikr allah pridėkite šią galingą dua\").",
-      "Liūdesio („ar poreikio metu pakartoti šią musulmonų maldą\")."
+      "Pradėkite nuoširdžiu ketinimu ieškoti Alacho atleidimo.",
+      "Tarkite: La ilaha illallahul-Halimul-Karim, la ilaha illallahul-'Aliyyul-'Azim.",
+      "Tada tarkite: Subhanallahi Rabbis-samawatis-sab'i wa Rabbil-'Arshil-'Azim.",
+      "Baikite žodžiais: Alhamdu lillahi Rabbil-'alamin.",
+      "Apmąstykite prasmę: garbinamas tik Alachas, Kantriausiasis, Dosniausiasis, Aukščiausiasis, septynių dangų ir Sosto Viešpats."
     ]
   },
   "faq": [],
